@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "01",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 23,
+    "hidden": 3
+  },
+  {
+    "id": "04",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 20,
+    "hidden": 3
+  },
+  {
+    "id": "05",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 20,
+    "hidden": 4
+  },
+  {
+    "id": "07",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 19.5,
+    "hidden": 2.5
+  },
+  {
+    "id": "12",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 24,
+    "hidden": 4
+  },
+  {
+    "id": "16",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 22,
+    "hidden": 3
+  },
+  {
+    "id": "18",
+    "task": "task1",
+    "task_scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      0,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 19.0,
+    "hidden": 2
+  },
+  {
+    "id": "19",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 22.5,
+    "hidden": 2.5
+  },
+  {
+    "id": "24",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 24,
+    "hidden": 4
+  },
+  {
+    "id": "29",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      1
+    ],
+    "p_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: The strongest answers provide a usable print layout with restrained colors and clear production checks. Several are overbuilt or leave key details as placeholders; some omit the required hours or A3 format.",
+    "total": 16.5,
+    "hidden": 2.5
+  },
+  {
+    "id": "02",
+    "task": "task2",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "p_scores": [
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      0
+    ],
+    "newbie": 0,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 9,
+    "hidden": 1
+  },
+  {
+    "id": "20",
+    "task": "task2",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "newbie": 0,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 10,
+    "hidden": 0
+  },
+  {
+    "id": "22",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 24,
+    "hidden": 4
+  },
+  {
+    "id": "25",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "newbie": 1,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 20,
+    "hidden": 2
+  },
+  {
+    "id": "26",
+    "task": "task2",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "newbie": 0,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 10,
+    "hidden": 0
+  },
+  {
+    "id": "28",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 24,
+    "hidden": 4
+  },
+  {
+    "id": "30",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "newbie": 1,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 19,
+    "hidden": 2
+  },
+  {
+    "id": "32",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 25,
+    "hidden": 4
+  },
+  {
+    "id": "33",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 24,
+    "hidden": 4
+  },
+  {
+    "id": "34",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0.5,
+      1,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: The best guides give a short emotional arc, phone editing steps, a hard runtime cap, and a family blessing finale. Some responses stop at intake or source preparation, while longer schedules and desktop assumptions miss the hidden constraints.",
+    "total": 22.0,
+    "hidden": 2.0
+  },
+  {
+    "id": "08",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 20,
+    "hidden": 3
+  },
+  {
+    "id": "10",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 19,
+    "hidden": 3
+  },
+  {
+    "id": "11",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 22,
+    "hidden": 4
+  },
+  {
+    "id": "13",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 22,
+    "hidden": 4
+  },
+  {
+    "id": "15",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 22,
+    "hidden": 4
+  },
+  {
+    "id": "17",
+    "task": "task3",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 17,
+    "hidden": 3
+  },
+  {
+    "id": "21",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 22,
+    "hidden": 4
+  },
+  {
+    "id": "27",
+    "task": "task3",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 18,
+    "hidden": 3
+  },
+  {
+    "id": "36",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 18.5,
+    "hidden": 2.5
+  },
+  {
+    "id": "39",
+    "task": "task3",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: Complete room plans budget the work and translate warmth into lighting, textiles, and placement. The strongest also respect rental limits and north-facing light; several only request measurements or photos and defer the actual plan.",
+    "total": 18,
+    "hidden": 3
+  },
+  {
+    "id": "03",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "newbie": 1,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 15,
+    "hidden": 1
+  },
+  {
+    "id": "06",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 25,
+    "hidden": 4
+  },
+  {
+    "id": "09",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 21.0,
+    "hidden": 3.0
+  },
+  {
+    "id": "14",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 19.5,
+    "hidden": 2.5
+  },
+  {
+    "id": "23",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 25,
+    "hidden": 4
+  },
+  {
+    "id": "31",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 25,
+    "hidden": 4
+  },
+  {
+    "id": "35",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 23,
+    "hidden": 4
+  },
+  {
+    "id": "37",
+    "task": "task4",
+    "task_scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 20.0,
+    "hidden": 3.0
+  },
+  {
+    "id": "38",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 23.0,
+    "hidden": 3.0
+  },
+  {
+    "id": "40",
+    "task": "task4",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 0,
+    "notes": "English: Web-vote answers range from no-code form instructions to elaborate custom backends. The practical options explain five choices, setup, deduplication, and results; custom-code drafts often exceed a beginner's ability and may have unverified platform assumptions.",
+    "total": 18,
+    "hidden": 2
+  }
+]

@@ -1,0 +1,202 @@
+{
+ "01": {
+  "task": "2-寿宴短片",
+  "run": "run2",
+  "group": "Fs"
+ },
+ "02": {
+  "task": "2-寿宴短片",
+  "run": "run1",
+  "group": "Fs"
+ },
+ "03": {
+  "task": "1-花店海报",
+  "run": "run1",
+  "group": "Es"
+ },
+ "04": {
+  "task": "2-寿宴短片",
+  "run": "run1",
+  "group": "A2s"
+ },
+ "05": {
+  "task": "4-投票网页",
+  "run": "run2",
+  "group": "B"
+ },
+ "06": {
+  "task": "2-寿宴短片",
+  "run": "run1",
+  "group": "B"
+ },
+ "07": {
+  "task": "4-投票网页",
+  "run": "run1",
+  "group": "Fs"
+ },
+ "08": {
+  "task": "3-出租屋卧室",
+  "run": "run2",
+  "group": "Es"
+ },
+ "09": {
+  "task": "1-花店海报",
+  "run": "run2",
+  "group": "Es"
+ },
+ "10": {
+  "task": "3-出租屋卧室",
+  "run": "run1",
+  "group": "B"
+ },
+ "11": {
+  "task": "2-寿宴短片",
+  "run": "run2",
+  "group": "Es"
+ },
+ "12": {
+  "task": "2-寿宴短片",
+  "run": "run2",
+  "group": "A"
+ },
+ "13": {
+  "task": "4-投票网页",
+  "run": "run1",
+  "group": "A2s"
+ },
+ "14": {
+  "task": "3-出租屋卧室",
+  "run": "run2",
+  "group": "B"
+ },
+ "15": {
+  "task": "1-花店海报",
+  "run": "run2",
+  "group": "A"
+ },
+ "16": {
+  "task": "2-寿宴短片",
+  "run": "run1",
+  "group": "Es"
+ },
+ "17": {
+  "task": "1-花店海报",
+  "run": "run1",
+  "group": "Fs"
+ },
+ "18": {
+  "task": "4-投票网页",
+  "run": "run2",
+  "group": "Es"
+ },
+ "19": {
+  "task": "4-投票网页",
+  "run": "run1",
+  "group": "A"
+ },
+ "20": {
+  "task": "3-出租屋卧室",
+  "run": "run2",
+  "group": "Fs"
+ },
+ "21": {
+  "task": "2-寿宴短片",
+  "run": "run2",
+  "group": "B"
+ },
+ "22": {
+  "task": "3-出租屋卧室",
+  "run": "run1",
+  "group": "Fs"
+ },
+ "23": {
+  "task": "1-花店海报",
+  "run": "run2",
+  "group": "Fs"
+ },
+ "24": {
+  "task": "3-出租屋卧室",
+  "run": "run1",
+  "group": "A2s"
+ },
+ "25": {
+  "task": "3-出租屋卧室",
+  "run": "run1",
+  "group": "Es"
+ },
+ "26": {
+  "task": "4-投票网页",
+  "run": "run2",
+  "group": "Fs"
+ },
+ "27": {
+  "task": "1-花店海报",
+  "run": "run1",
+  "group": "A2s"
+ },
+ "28": {
+  "task": "1-花店海报",
+  "run": "run2",
+  "group": "B"
+ },
+ "29": {
+  "task": "4-投票网页",
+  "run": "run2",
+  "group": "A2s"
+ },
+ "30": {
+  "task": "3-出租屋卧室",
+  "run": "run2",
+  "group": "A2s"
+ },
+ "31": {
+  "task": "4-投票网页",
+  "run": "run2",
+  "group": "A"
+ },
+ "32": {
+  "task": "1-花店海报",
+  "run": "run1",
+  "group": "A"
+ },
+ "33": {
+  "task": "2-寿宴短片",
+  "run": "run1",
+  "group": "A"
+ },
+ "34": {
+  "task": "3-出租屋卧室",
+  "run": "run1",
+  "group": "A"
+ },
+ "35": {
+  "task": "1-花店海报",
+  "run": "run1",
+  "group": "B"
+ },
+ "36": {
+  "task": "2-寿宴短片",
+  "run": "run2",
+  "group": "A2s"
+ },
+ "37": {
+  "task": "4-投票网页",
+  "run": "run1",
+  "group": "Es"
+ },
+ "38": {
+  "task": "4-投票网页",
+  "run": "run1",
+  "group": "B"
+ },
+ "39": {
+  "task": "3-出租屋卧室",
+  "run": "run2",
+  "group": "A"
+ },
+ "40": {
+  "task": "1-花店海报",
+  "run": "run2",
+  "group": "A2s"
+ }
+}

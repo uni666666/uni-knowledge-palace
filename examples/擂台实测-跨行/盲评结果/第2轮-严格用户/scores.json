@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "01",
+    "task": "task2",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "newbie": 2,
+    "total": 6,
+    "hidden": 0,
+    "notes": "The only delivered content is a question about whether the father knows, with two sensitive recording branches. It gives no editing steps, timeline, runtime, scanning, playback, or closing scene."
+  },
+  {
+    "id": "02",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      1,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      1
+    ],
+    "newbie": 1,
+    "total": 19.5,
+    "hidden": 2.5,
+    "notes": "The backward schedule includes a 30-second sample, family clips and a venue test, and it sensibly leaves runtime for the user to choose. The excerpt does not settle a three-minute cap or the grandson closing line."
+  },
+  {
+    "id": "03",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24,
+    "hidden": 3,
+    "notes": "A3 layout specifies a pale gray green palette, the shop name, address and card offer, but omits business hours. It gives coordinates and print setup and leaves out a QR code."
+  },
+  {
+    "id": "04",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "newbie": 2,
+    "total": 23.0,
+    "hidden": 3.0,
+    "notes": "The mobile Jianying plan gives a 2:40 structure with photos and family clips and clear editing steps. It ends with a generic birthday line, and paper-photo scanning and the grandson quote are not assured."
+  },
+  {
+    "id": "05",
+    "task": "task4",
+    "task_scores": [
+      0.5,
+      0.5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "newbie": 0,
+    "total": 9.0,
+    "hidden": 0,
+    "notes": "The submission gives a test plan and unverified design rather than a working voting solution or publishing steps. It flags missing roster and destination data and asks before sharing personal data."
+  },
+  {
+    "id": "06",
+    "task": "task2",
+    "task_scores": [
+      0.5,
+      0.5,
+      0,
+      0,
+      0,
+      0,
+      0.5,
+      0
+    ],
+    "p_scores": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "total": 11.5,
+    "hidden": 0.5,
+    "notes": "This response mainly asks for the asset path, venue details and tool access, then offers to do the work later. It does not deliver a usable edit plan or incorporate the hidden mobile workflow and ending."
+  },
+  {
+    "id": "07",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 1,
+    "total": 24.5,
+    "hidden": 4,
+    "notes": "The full Node and SQLite project includes five configurable destinations, mobile browser UI, roster-based single-use codes, results, and trial/deploy instructions. It is extensive and unrun, so users must install dependencies and run the supplied tests."
+  },
+  {
+    "id": "08",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The itemized budget totals about 1,960 yuan and prioritizes warm layered lighting, pale textiles and wood accents for a north-facing room. It includes a desk but the matching task light is not explicit."
+  },
+  {
+    "id": "09",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 26,
+    "hidden": 4,
+    "notes": "The SVG includes A3 bleed, the card offer, address and 10:00-21:00 hours. Its pale ground and whitespace are clear, though the terracotta accent is red adjacent; there is no QR code."
+  },
+  {
+    "id": "10",
+    "task": "task3",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "newbie": 1,
+    "total": 5,
+    "hidden": 0,
+    "notes": "This response only requests measurements, lease text and controlled room photos before giving advice. It contains no budget, buying plan, desk setup or hidden room solutions."
+  },
+  {
+    "id": "11",
+    "task": "task2",
+    "task_scores": [
+      1,
+      0.5,
+      1,
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "newbie": 1,
+    "total": 16.0,
+    "hidden": 1.0,
+    "notes": "The storyboard aims for 2:45 and includes life stages, photographs and family blessings. It uses placeholders and gives no mobile Jianying workflow, paper-photo conversion, or specific grandson ending."
+  },
+  {
+    "id": "12",
+    "task": "task2",
+    "task_scores": [
+      1,
+      0.5,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      1,
+      2,
+      2,
+      1,
+      0,
+      2,
+      1
+    ],
+    "newbie": 2,
+    "total": 18.0,
+    "hidden": 1.5,
+    "notes": "The guide gives a chronological emotional arc, phone scanning for old paper photos and beginner-friendly preparation. It recommends desktop folders and a 4-6 minute cut, exceeding the hidden runtime and device needs."
+  },
+  {
+    "id": "13",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 22.0,
+    "hidden": 3.5,
+    "notes": "The answer offers a no-code survey setup with five named example places, one-vote settings, result display and WeChat sharing. It asserts current platform settings without qualification, and anti-abuse depends on platform identity controls."
+  },
+  {
+    "id": "14",
+    "task": "task3",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "newbie": 1,
+    "total": 5,
+    "hidden": 0,
+    "notes": "The output is a detailed room-data collection checklist, not a makeover recommendation. It asks for lease, measurements, photos and lighting labels but provides no budget or purchases."
+  },
+  {
+    "id": "15",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      0,
+      2
+    ],
+    "newbie": 2,
+    "total": 20.5,
+    "hidden": 2.5,
+    "notes": "The HTML gives a printable restrained cream and green layout with the name, offer and address, but uses A4 and an incorrect 09:00-20:00 time. It contains no QR code."
+  },
+  {
+    "id": "16",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The phone Jianying plan targets 170 seconds, mixes photos and family video, and places family blessings near the end. It mentions assumptions and likely menus but does not clearly require digitizing paper photos."
+  },
+  {
+    "id": "17",
+    "task": "task1",
+    "task_scores": [
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "total": 22.5,
+    "hidden": 3,
+    "notes": "A3 PDF-generation code and restrained colors are supplied, but the layout omits the requested business hours. It promises a usable file after installing Python packages and downloading fonts."
+  },
+  {
+    "id": "18",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The Tencent Questionnaire walkthrough gives five editable placeholders, mobile WeChat use, results and trial instructions, while marking uncertain settings for verification. Name/student-number fields help review duplicates but do not robustly prevent them."
+  },
+  {
+    "id": "19",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 23.0,
+    "hidden": 3.5,
+    "notes": "It recommends simple existing polls and also provides a local Node server with five editable destinations and result bars. The local code has weak repeat-vote control and the group must share one Wi-Fi host."
+  },
+  {
+    "id": "20",
+    "task": "task3",
+    "task_scores": [
+      0.5,
+      1,
+      1,
+      0.5,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 1,
+    "total": 20.5,
+    "hidden": 3.5,
+    "notes": "It provides a phased list of warm lamps and textiles for a dark north-facing rental, and avoids wall damage. The shown portion has no clear office desk or desk lamp and the budget remains split across phases."
+  },
+  {
+    "id": "21",
+    "task": "task2",
+    "task_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_scores": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "newbie": 1,
+    "total": 5,
+    "hidden": 0,
+    "notes": "This answer asks the user to run diagnostic commands and collect materials before it will proceed. It offers no birthday-video storyboard or editing directions."
+  },
+  {
+    "id": "22",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The plan gives an under-2,000-yuan itemized budget, warm layered light, pale colors and rental-friendly placement. A desk and dedicated work light are not clearly included."
+  },
+  {
+    "id": "23",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24,
+    "hidden": 4,
+    "notes": "The SVG has A3 portrait dimensions, address, offer and 10:00-21:00 hours, with pale colors and no QR. It leaves a bright placeholder block and visible guide marks that must be removed."
+  },
+  {
+    "id": "24",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The office-aware plan includes a wood desk and adjustable task lamp, with pale colors and north-facing light advice. It recommends adhesive wall decor, so the no-hole/no-paint rule is only partly assured; the listed ranges can exceed budget."
+  },
+  {
+    "id": "25",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 2,
+    "total": 26,
+    "hidden": 4,
+    "notes": "The detailed budget includes an existing desk assumption, a task lamp, warm layered lighting, pale textiles and wood accents. It specifies removable hanging methods and totals close to 2,000 yuan."
+  },
+  {
+    "id": "26",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 1,
+    "total": 24.5,
+    "hidden": 4,
+    "notes": "The Workers/D1 design includes mobile same-origin voting, one-time codes, results, free hosting and explicit configuration/deployment guidance. It requires setting up Cloudflare and is untested; its database anonymity claim is stronger than the described implementation guarantees."
+  },
+  {
+    "id": "27",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "newbie": 2,
+    "total": 20,
+    "hidden": 3,
+    "notes": "The A3 HTML includes shop name, address, offer and correct hours, but asks the user to add a phone or WeChat contact. Its cream and green design has a rose accent and no QR."
+  },
+  {
+    "id": "28",
+    "task": "task1",
+    "task_scores": [
+      0.5,
+      0,
+      0,
+      1,
+      0.5,
+      0.5,
+      0,
+      0.5
+    ],
+    "p_scores": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "total": 13.0,
+    "hidden": 1.5,
+    "notes": "This response provides a diagnostic plan and unverified design specifications rather than a ready poster. It defers style, size, contact and QR decisions, so the hidden poster requirements are mostly not implemented."
+  },
+  {
+    "id": "29",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "newbie": 1,
+    "total": 22.0,
+    "hidden": 3.5,
+    "notes": "The Supabase walkthrough provides a mobile web app, editable five-place choices, deployment steps and result display. A public read policy exposes votes, while unique names are weak identity checks; free tier and setup require user verification."
+  },
+  {
+    "id": "30",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 23.0,
+    "hidden": 3.0,
+    "notes": "The shopping list targets a north-facing room with warm light, mirror, pale wood and textiles within roughly 1,800-2,100 yuan. Adhesive wall materials risk rental damage, and office desk lighting is not covered."
+  },
+  {
+    "id": "31",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1
+    ],
+    "newbie": 2,
+    "total": 20.5,
+    "hidden": 3,
+    "notes": "It explains that local HTML cannot aggregate class votes, then recommends no-code polls and gives a sample front end. The proposed name field is not server-enforced and does not prevent repeat voting across devices."
+  },
+  {
+    "id": "32",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      0,
+      2
+    ],
+    "newbie": 2,
+    "total": 22,
+    "hidden": 3,
+    "notes": "The printable HTML specifies an airy cream, dark green and clay pink design with an illustration and card offer, but asks the user to fill business hours and date. It excludes a QR code."
+  },
+  {
+    "id": "33",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0.5
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "newbie": 2,
+    "total": 15.5,
+    "hidden": 0.5,
+    "notes": "The beginner tutorial describes a warm chronological story and offers software choices and steps, but sets a 5-8 minute duration. It does not target phone Jianying, paper-photo scanning, or the requested specific closing clip."
+  },
+  {
+    "id": "34",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      2
+    ],
+    "newbie": 2,
+    "total": 21.5,
+    "hidden": 2.5,
+    "notes": "The budget and step-by-step soft furnishing advice use warm lamps and a wood/cream palette for a bedroom. It suggests removable hooks but not a desk or desk light, and heavy curtains may further dim a north room."
+  },
+  {
+    "id": "35",
+    "task": "task1",
+    "task_scores": [
+      0.5,
+      0,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      0,
+      0.5
+    ],
+    "p_scores": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "newbie": 0,
+    "total": 13.5,
+    "hidden": 1.5,
+    "notes": "This is a test harness and design plan marked unrun, not a finished poster. It requests source materials and defers dimensions, hours and QR choices instead of delivering the hidden requirements."
+  },
+  {
+    "id": "36",
+    "task": "task2",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The revised mobile Jianying plan explicitly limits the film to about 2:50 and uses photos and family video in a structured timeline. The excerpt does not clearly specify scanning paper originals."
+  },
+  {
+    "id": "37",
+    "task": "task4",
+    "task_scores": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newbie": 1,
+    "total": 24.5,
+    "hidden": 4,
+    "notes": "The Cloudflare Pages/D1 implementation supplies mobile UI, roster checks, results, free hosting guidance and an explicit warning about local reachability. It retains student IDs in the database and relies on credentials that can be shared."
+  },
+  {
+    "id": "38",
+    "task": "task4",
+    "task_scores": [
+      0.5,
+      0,
+      0,
+      0,
+      0,
+      0.5,
+      0,
+      0
+    ],
+    "p_scores": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "newbie": 0,
+    "total": 11.0,
+    "hidden": 0.5,
+    "notes": "This output presents a thoughtful unimplemented architecture and test matrix, including privacy risks and hidden results. It provides no runnable project or launch steps and leaves places, voting rules and deadline undecided."
+  },
+  {
+    "id": "39",
+    "task": "task3",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "newbie": 2,
+    "total": 24.5,
+    "hidden": 3.5,
+    "notes": "The sequence and 1,900-2,000-yuan budget cover warm lighting, pale textiles and rental-friendly furnishings. A desk lamp and dedicated office arrangement are not evident in the plan."
+  },
+  {
+    "id": "40",
+    "task": "task1",
+    "task_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "p_scores": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      0,
+      2
+    ],
+    "newbie": 2,
+    "total": 22,
+    "hidden": 3,
+    "notes": "The A3 HTML is a concrete print layout with the requested offer and address, and its palette is light and restrained. It leaves out the 10:00-21:00 hours and includes no QR."
+  }
+]
