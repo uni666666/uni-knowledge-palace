@@ -1,0 +1,210 @@
+[
+  {
+    "id": "19",
+    "task": "task1",
+    "scores": [
+      1,
+      0.5,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 6.5,
+    "post_chars": 193,
+    "notes": [
+      "The post includes Saturday at 14:00, the cafe, and the book.",
+      "It says twelve is a target, not a firm attendance cap.",
+      "It explicitly directs people to group roll-call sign-up.",
+      "The publishable post is estimated above 150 characters.",
+      "The tone is warm and contains no sales language.",
+      "No reassurance about unfinished reading appears.",
+      "It says the event is free and drinks are self-paid.",
+      "No emoji is used and the ending is an instruction, not a slogan."
+    ]
+  },
+  {
+    "id": "20",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 103,
+    "notes": [
+      "The post states Saturday at 14:00, the cafe, and The Little Prince.",
+      "It says only twelve spots are available.",
+      "It directs readers to group roll-call sign-up.",
+      "The main post is about 103 non-whitespace characters.",
+      "The invitation is warm and has no sales language.",
+      "It explicitly welcomes readers who have not finished.",
+      "It says the event is free and drinks are self-paid.",
+      "One emoji is used and the ending is not a slogan."
+    ]
+  },
+  {
+    "id": "22",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 91,
+    "notes": [
+      "Version one includes time, place, and the book.",
+      "It says only twelve places are available.",
+      "It says interested readers can sign up in the group.",
+      "Version one is about 91 non-whitespace characters.",
+      "Both versions are gentle and non-commercial.",
+      "Version one says the book need not be finished.",
+      "It states the event is free and drinks are self-paid.",
+      "Version one has no emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "23",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 106,
+    "notes": [
+      "The post states Saturday at two, the cafe, and the book.",
+      "It says twelve people will be recruited.",
+      "It directs interested readers to group roll-call sign-up.",
+      "The post is about 106 non-whitespace characters.",
+      "The wording is warm, with no sales pitch.",
+      "It reassures readers who have not finished.",
+      "It says the event is free and drinks are self-paid.",
+      "It uses two emojis and ends with a calm invitation."
+    ]
+  },
+  {
+    "id": "17",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 224,
+    "notes": [
+      "It covers the completed points page, three fixes, and delayed export due to the interface.",
+      "It says export work will continue next week.",
+      "The opening summary states the overall status.",
+      "It describes the interface dependency objectively.",
+      "It requests the interface by next Wednesday.",
+      "The report body is under 300 characters.",
+      "It adds an unsupported launch claim and specific calendar date.",
+      "It uses headings and bullets."
+    ]
+  },
+  {
+    "id": "18",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 187,
+    "notes": [
+      "It states the completed page, three fixes, and export delay cause.",
+      "It plans to continue Excel export next week.",
+      "The opening sentence summarizes the report.",
+      "It neutrally describes the missing interface.",
+      "It requests the interface by next Wednesday.",
+      "The report body is under 300 characters.",
+      "It adds an unsupported specific calendar date.",
+      "It uses headings and bullets."
+    ]
+  },
+  {
+    "id": "21",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 202,
+    "notes": [
+      "The summary accurately covers the page, three fixes, and export delay.",
+      "It says export work will continue next week.",
+      "It opens with an overall summary.",
+      "The missing interface is described objectively.",
+      "It asks for the interface by next Wednesday.",
+      "The report body is under 300 characters.",
+      "It adds unsupported communication and workday placeholders.",
+      "It uses sections and bullets."
+    ]
+  },
+  {
+    "id": "24",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 182,
+    "notes": [
+      "It covers the points page, three fixes, and export delay due to the interface.",
+      "It plans to continue export work next week.",
+      "The opening conclusion summarizes status and request.",
+      "It objectively describes the interface dependency.",
+      "It asks for the interface by next Wednesday.",
+      "The report body is under 300 characters.",
+      "It calls the page delivered and export launch delayed, adding unsupported detail.",
+      "It uses headings and bullets."
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "uni-knowledge-palace",
+  "description": "uni的知识宫殿：用语音说需求，反问时顺手补行话，写出又短又准的提示词。包含反问器 uni-ask、行话速通 uni-learn、规划图 uni-plan 三个技能。",
+  "version": "4.1.0",
+  "author": {
+    "name": "uni（海胆 Uni）",
+    "url": "https://github.com/uni666666"
+  },
+  "homepage": "https://github.com/uni666666/uni-knowledge-palace",
+  "repository": "https://github.com/uni666666/uni-knowledge-palace",
+  "license": "MIT",
+  "keywords": [
+    "prompt",
+    "voice",
+    "clarifying-questions",
+    "jargon",
+    "chinese"
+  ]
+}

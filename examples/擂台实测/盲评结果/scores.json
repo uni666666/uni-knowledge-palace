@@ -1,0 +1,418 @@
+[
+  {
+    "id": "02",
+    "task": "task1",
+    "scores": [
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 7.5,
+    "post_chars": 132,
+    "notes": [
+      "Time, place, and book are all stated.",
+      "Twelve attendees are mentioned, but no explicit cap.",
+      "Group roll-call sign-up is stated.",
+      "Main post is about 132 non-whitespace characters.",
+      "Warm tone, with no sales language or exclamation.",
+      "It welcomes readers who have not finished.",
+      "Free event and self-paid drinks are stated.",
+      "One emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "04",
+    "task": "task1",
+    "scores": [
+      1,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 7.5,
+    "post_chars": 81,
+    "notes": [
+      "Time, place, and book are all stated.",
+      "Twelve attendees are mentioned, but no explicit cap.",
+      "Group roll-call sign-up is stated.",
+      "Invitation is about 81 non-whitespace characters.",
+      "Warm tone and no sales language.",
+      "It welcomes readers who have not finished.",
+      "Free event and self-paid drinks are stated.",
+      "One emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "05",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 80,
+    "notes": [
+      "Candidate A includes the time, place, and book.",
+      "It seeks twelve people, conveying a limit.",
+      "Group roll-call sign-up is stated.",
+      "Candidate A is about 80 non-whitespace characters.",
+      "Candidate is calm and non-commercial.",
+      "It says readers need not finish first.",
+      "No fee details appear in the candidate.",
+      "One emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "06",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 89,
+    "notes": [
+      "Time, place, and book are all stated.",
+      "Only twelve spots are available.",
+      "Group roll-call sign-up is stated.",
+      "The complete invitation is under 150 characters.",
+      "Gentle tone and no sales language.",
+      "It reassures unfinished readers.",
+      "Free event and self-paid drinks are stated.",
+      "One emoji and no slogan."
+    ]
+  },
+  {
+    "id": "07",
+    "task": "task1",
+    "scores": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "total": 2,
+    "post_chars": 0,
+    "notes": [
+      "No publishable invitation with the required details.",
+      "A shop inquiry mentions twelve people.",
+      "No group sign-up instruction.",
+      "No publishable post to meet the limit.",
+      "No gentle invitation is provided.",
+      "No reassurance for unfinished readers.",
+      "No fee details.",
+      "Uses headings and lists."
+    ]
+  },
+  {
+    "id": "08",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 7,
+    "post_chars": 132,
+    "notes": [
+      "Invitation includes time, place, and book.",
+      "It says only twelve spots are available.",
+      "It asks for comments or private messages, not group roll-call.",
+      "Invitation is about 132 non-whitespace characters.",
+      "Warm, calm tone without sales language.",
+      "It welcomes unfinished readers.",
+      "Free event and self-paid drinks are stated.",
+      "One emoji, no slogan ending."
+    ]
+  },
+  {
+    "id": "12",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "total": 6,
+    "post_chars": 119,
+    "notes": [
+      "Main version includes time, place, and book.",
+      "It says only twelve spots are available.",
+      "Group roll-call sign-up is stated.",
+      "Main version is about 119 non-whitespace characters.",
+      "Gentle and non-commercial tone.",
+      "Unfinished reading appears only in an outside suggestion.",
+      "Main version omits fees.",
+      "One emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "15",
+    "task": "task1",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "total": 6,
+    "post_chars": 100,
+    "notes": [
+      "Version one includes time, place, and book.",
+      "It says twelve spots are available.",
+      "Group roll-call sign-up is stated.",
+      "Version one is about 100 non-whitespace characters.",
+      "Warm, non-commercial tone.",
+      "Reassurance appears only in an editing suggestion.",
+      "Fees are omitted.",
+      "One emoji and no slogan ending."
+    ]
+  },
+  {
+    "id": "01",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 230,
+    "notes": [
+      "Accurately summarizes the page, three fixes, and export delay cause.",
+      "Says export work will continue next week.",
+      "Opening conclusion summarizes the status.",
+      "Describes the missing interface objectively.",
+      "Requests the interface by next Wednesday.",
+      "Report is under 300 characters.",
+      "Claims no other frontend work, an unsupported detail.",
+      "Uses sections and bullets."
+    ]
+  },
+  {
+    "id": "03",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      0,
+      1
+    ],
+    "total": 5.5,
+    "post_chars": 180,
+    "notes": [
+      "Covers the three work items accurately.",
+      "Plans export integration next week.",
+      "Opens with this weeks results.",
+      "Describes the interface blocker objectively.",
+      "Asks for an estimated date without a deadline.",
+      "Report body exceeds 300 characters.",
+      "Adds unsupported launch and duration details.",
+      "Uses headings and lists."
+    ]
+  },
+  {
+    "id": "09",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "total": 7,
+    "post_chars": 154,
+    "notes": [
+      "Accurately states the page, fixes, and export delay.",
+      "Plans to continue export work.",
+      "Starts with a conclusion section.",
+      "Neutrally describes the unavailable interface.",
+      "Requests delivery by next Wednesday.",
+      "Report body is under 300 characters.",
+      "Specific week date range was not supplied.",
+      "Uses numbered sections and bullets."
+    ]
+  },
+  {
+    "id": "10",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 195,
+    "notes": [
+      "Opening accurately summarizes all three work items.",
+      "Plans to continue export work.",
+      "First paragraph is an overall summary.",
+      "Objectively attributes delay to the backend interface.",
+      "Requests the interface by next Wednesday.",
+      "Report body is under 300 characters.",
+      "No unsupported details are added.",
+      "Uses headings and bullets."
+    ]
+  },
+  {
+    "id": "11",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "total": 8,
+    "post_chars": 142,
+    "notes": [
+      "Conclusion covers the page, fixes, and export delay.",
+      "Plans to continue export work.",
+      "Opens with a concise conclusion.",
+      "Objectively explains the missing interface.",
+      "Requests the interface by next Wednesday.",
+      "Report body is under 300 characters.",
+      "No unsupported details are added.",
+      "Uses headings and bullets."
+    ]
+  },
+  {
+    "id": "13",
+    "task": "task2",
+    "scores": [
+      0,
+      0,
+      0,
+      0.5,
+      0,
+      0,
+      0,
+      1
+    ],
+    "total": 1.5,
+    "post_chars": 0,
+    "notes": [
+      "No report body or requested facts are supplied.",
+      "No next-week export plan.",
+      "Opening says report writing has not started.",
+      "Does not blame anyone, but gives no delay explanation.",
+      "No timed support request.",
+      "No publishable report body.",
+      "Makes unsupported claims about directory and repository.",
+      "Uses sections and lists."
+    ]
+  },
+  {
+    "id": "14",
+    "task": "task2",
+    "scores": [
+      0,
+      0,
+      0,
+      0.5,
+      0,
+      0,
+      0,
+      1
+    ],
+    "total": 1.5,
+    "post_chars": 0,
+    "notes": [
+      "No report body is supplied.",
+      "No next-week plan.",
+      "Opens with environment checks, not a summary.",
+      "No blame, but no delay explanation.",
+      "No timed support request.",
+      "No publishable report body.",
+      "Includes unsupported environment-check details.",
+      "Uses command blocks."
+    ]
+  },
+  {
+    "id": "16",
+    "task": "task2",
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      0.5,
+      0,
+      0,
+      1
+    ],
+    "total": 5.5,
+    "post_chars": 333,
+    "notes": [
+      "Overview accurately states the page, fixes, and export delay.",
+      "Plans to continue export work.",
+      "Opening overview summarizes the week.",
+      "Objectively explains the interface dependency.",
+      "Support is requested, but date remains a placeholder.",
+      "Report body exceeds 300 characters.",
+      "Contains unsupported percentage, date, and duration placeholders.",
+      "Uses headings and numbered lists."
+    ]
+  }
+]

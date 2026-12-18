@@ -1,0 +1,122 @@
+{
+ "01": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "D"
+ },
+ "02": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "C"
+ },
+ "03": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "A"
+ },
+ "04": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "C"
+ },
+ "05": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "B"
+ },
+ "06": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "D"
+ },
+ "07": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "B"
+ },
+ "08": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "D"
+ },
+ "09": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "C"
+ },
+ "10": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "C"
+ },
+ "11": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "D"
+ },
+ "12": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "A"
+ },
+ "13": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "B"
+ },
+ "14": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "B"
+ },
+ "15": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "A"
+ },
+ "16": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "A"
+ },
+ "17": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "F"
+ },
+ "18": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "F"
+ },
+ "19": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "F"
+ },
+ "20": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "E"
+ },
+ "21": {
+  "task": "2-周报",
+  "run": "run1",
+  "group": "E"
+ },
+ "22": {
+  "task": "1-读书会文案",
+  "run": "run2",
+  "group": "E"
+ },
+ "23": {
+  "task": "1-读书会文案",
+  "run": "run1",
+  "group": "F"
+ },
+ "24": {
+  "task": "2-周报",
+  "run": "run2",
+  "group": "E"
+ }
+}
