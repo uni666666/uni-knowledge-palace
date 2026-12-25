@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我改下简历，我做过两年行政，想投人事专员",
+ "result": "**小样**（行政 → 人事，改写示例）：\n- 原：负责公司日常行政事务，协助接待、采购、文件整理\n- 改：统筹 [补充：人数] 人规模公司的行政后勤，承担入离职资料归档、考勤汇总、会议与接待安排\n- 改：建立 [补充：某项] 台账，使 [补充：某事] 效率提升 [补充：数据]\n\n**我猜的**：你没做过正式 HR 岗，要把行政里和人事沾边的活（入离职、考勤、招聘协助、员工活动）提到前面。\n\n**第 1 题：你想怎么改？**\nA. 转岗型简历（把行政经历按人事相关度重写，突出相关职责）\nB. 只润色语句（不动结构）\nC. 从零按人事模板重排\nD. 先帮我挖经历（我一条条问你）\nE. 其他：直接说\n\n💡 转岗型简历 = 经历不变、重点换成目标岗位要的，写上能防止 AI 把你写成纯行政。\n\n**第 2 题：你手上有什么？**\nA. 我把现有简历文字贴过来（推荐）\nB. 没写好，我口述\nC. 只有岗位要求（JD）\nD. 简历和 JD 都有\nE. 其他：直接说\n\n💡 JD = 招聘岗位描述，写上能防止简历写得和岗位不对口。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "59534e40-b687-4ec3-90b6-57e4b56f2f0a",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 198,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 498,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 198,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 498,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 198,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 198
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0082234,
+ "error": null
+}

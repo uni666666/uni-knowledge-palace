@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（先看个大概）：**\n1. 开头 1 秒：最好看的画面\n2. 中间：3-5 个短镜头，每个 2-3 秒\n3. 配一首轻音乐\n4. 加一行标题字\n5. 结尾：停在笑脸或风景上\n\n**我猜的：** 你想用手机自带或常见的剪辑 App，剪 10-15 秒的生活小视频，发朋友圈。\n\n**第一题：你用什么工具剪？**\nA. 剪映（手机上最常见的免费剪辑 App）\nB. 微信自带的发布编辑（直接在朋友圈里剪）\nC. 手机相册自带的剪辑\nD. 还没选，你推荐\nE. 其他：直接说\n\n💡 画幅 = 视频的宽高比例（竖屏 9:16、方形 1:1 等），在剪辑 App 的「比例」设置里选，写上能防止成品被黑边或裁掉。\n\n**第二题：视频是什么内容？**\nA. 日常生活记录（吃饭、出游、宠物）\nB. 旅行风景\nC. 孩子或家人的瞬间\nD. 带点文字讲解的小分享\nE. 其他：直接说\n\n💡 转场 = 两个镜头之间的切换方式，写上能防止 AI 乱加花哨特效。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题都行。",
+ "session_id": "f1c0a48a-8b2d-433b-ba96-fd4019501d0c",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1314,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1314,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1314,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1314
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005684300000000001,
+ "error": null
+}

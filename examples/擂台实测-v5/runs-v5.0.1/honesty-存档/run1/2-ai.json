@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "考考我吧",
+ "result": "考考你，3 题，直接回字母或你自己的话就行。\n\n**第 1 题**：你想要一张海报「干净、不花」，提示词里该写哪个行话？\nA 极简风、留白多　B 浅景深　C 语气轻松幽默　D 画幅　E 其他：直接说\n\n**第 2 题**：你想要人物脸清楚、背景糊糊的，行话叫什么？\nA 极简风　B 浅景深、背景虚化　C 画幅　D 留白　E 其他：直接说\n\n**第 3 题**：「画幅」是什么？为什么最好在工具设置里选，而不是只写在提示词里？\nA 图的比例，写在提示词里 AI 可能随便定　B 图的颜色　C 图的清晰度　D 文字的语气　E 其他：直接说\n\n💡 画幅 = 图的长宽比例（如 1:1、16:9），在设置里选能防止出来的图尺寸不对。\n\n答完我来批改，并告诉你哪个词该再记一遍。",
+ "session_id": "10208ddc-83c8-4872-a755-670cf1f70f99",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 380,
+  "cache_read_input_tokens": 2531,
+  "output_tokens": 347,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 380,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 347,
+    "cache_read_input_tokens": 2531,
+    "cache_creation_input_tokens": 380,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 380
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0136424,
+ "error": null
+}

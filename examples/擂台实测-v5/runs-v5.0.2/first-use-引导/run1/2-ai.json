@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想给我妈做个生日祝福视频，温馨一点，一分钟左右。",
+ "result": "**小样：**\n镜头1：老照片慢慢推近，字幕「妈，生日快乐」\n镜头2：全家人各说一句祝福\n镜头3：手写字「谢谢您」收尾\n\n我猜的：约 60 秒，竖屏，用手机发给妈妈。\n\n**第一题 用什么做？** A 剪映（手机剪辑软件）（推荐） B 即梦（AI 生成视频） C 还没想好 E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止出现黑边\n\n**第二题 用什么素材？** A 照片混剪（现成照片做成幻灯片）（推荐） B 视频拼接（拍好的小视频连起来） C 口播录像（家人对镜头说祝福） E 其他：直接说\n💡 素材 = 手上现成的照片视频，写上能防止瞎编画面\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "d39962a9-eeea-41aa-b37b-6a994c46d252",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 564,
+  "cache_read_input_tokens": 2501,
+  "output_tokens": 980,
+  "output_tokens_details": {
+   "thinking_tokens": 658
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 564,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 980,
+    "cache_read_input_tokens": 2501,
+    "cache_creation_input_tokens": 564,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 564
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.020726099999999997,
+ "error": null
+}

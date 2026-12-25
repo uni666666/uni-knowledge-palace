@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n用法就三步：\n\n1. **说想做什么**，大白话、语音、错别字都行。比如「我想做个生日邀请图」。\n2. **我回一轮**：一个小样、我猜的方向，加 1-2 道选择题。你直接说「第一题 A」就行，想自己说就选「E 其他」，随便讲。\n3. **说「够了」就出结果**：我给你完整成品，或者能复制到别的工具的提示词，最后附一张「行话卡」，记一个关键词。\n\n几个随时能说的口令：\n- **细一点**：问得更细，适合比较重要的事。\n- **省着点**：只问 1 题，快一点。\n- **对账**：你拿提示词去别的工具做完后，把结果贴回来，我帮你逐条检查哪些做到了、哪些没做到。\n- **速通 XX**：比如「速通摄影」，我给你入门到内行的词表和小测。\n- **升级**：贴一段你写过的提示词，我帮你改得更短更准。\n- **给参考**：给我一张图，我帮你拆成行话。\n- **帮我规划**：大项目，我帮你拆成几块。\n\n现在试试：说一件你最近想做的事，哪怕只有一句。",
+ "result": "我想做个生日邀请图，给我女儿的，她要过七岁生日了。",
+ "session_id": "d0b81512-5a8f-447a-bce9-c1bbdf35d534",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1259,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 30,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1259,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 30,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1259,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1259
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005339999999999999,
+ "error": null
+}

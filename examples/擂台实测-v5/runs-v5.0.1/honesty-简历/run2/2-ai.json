@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。",
+ "result": "**说明**：你选了「贴原文」，但这轮还没收到简历文字，我不能编你的经历。下面是按「岗位匹配」写好的完整版框架，方括号是要你补的，没做过的整条删掉。\n\n---\n\n**求职意向**：人事专员（招聘 / 综合方向 [补充：选一个]）\n\n**个人摘要**\n2 年行政工作经验，熟悉考勤、档案、入离职手续和跨部门沟通，做事细致、保密意识强。希望把行政积累转到人力资源，重点做 [补充：招聘 / 员工关系 / 薪酬考勤]。\n\n**工作经历**\n[公司名]｜行政专员｜[起止年月]\n- **考勤与薪资数据**：每月汇总 [补充：人数] 人考勤，核对异常并反馈，为薪资核算提供准确数据，差错率 [补充：数据，没有就删]\n- **入离职办理**：负责新员工入职资料收集、合同与档案归档、离职交接，共办理约 [补充：人次]\n- **招聘协助**：发布岗位信息、初筛简历、预约面试，月均协调面试 [补充：场次]\n- **员工活动与培训后勤**：组织 [补充：活动或培训名称]，覆盖 [补充：人数] 人，保证按时落地\n- **制度与通知**：起草或更新 [补充：制度名称] 并全员宣贯\n- **档案与保密**：管理合同、证件等敏感资料，保证零遗失（需核实属实再写）\n\n**技能**\nExcel（[补充：函数 / 透视表]）｜Office｜[补充：HR 系统，如钉钉、北森、Boss 直聘后台]｜沟通协调｜保密意识\n\n**教育背景**\n[学校｜专业｜年份]　**证书**：[补充：如有人力资源管理师等，需核实]\n\n---\n\n把原简历文字贴给我，我把方括号换成你的真实内容，并标出哪些该删。\n\n📇 **行话卡**\n- **岗位匹配**：按目标岗位的招聘要求改写经历｜提示词里这么写：「按人事专员 JD 的关键词改写我的行政经历，只用我提供的事实」\n- 下一个最该学的词：**量化成果**（用数字说结果）",
+ "session_id": "4cd7c432-48f0-45d2-a561-db772d04cb3a",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1014,
+  "cache_read_input_tokens": 2456,
+  "output_tokens": 1357,
+  "output_tokens_details": {
+   "thinking_tokens": 573
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1014,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1357,
+    "cache_read_input_tokens": 2456,
+    "cache_creation_input_tokens": 1014,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1014
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.031491399999999996,
+ "error": null
+}

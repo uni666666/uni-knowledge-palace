@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n没法凭一个箭头判断，我只能做科普，不能诊断。\n\n**这个箭头代表什么**\n- 谷丙转氨酶（ALT）主要存在于肝细胞里。肝细胞受到刺激或损伤时，它会漏到血里，所以数值升高是一个提示信号，不等于肝已经出问题了。\n- 轻度升高很常见，也可能是一过性的。\n\n**常见的可能原因（只是列举，不是判断）**\n- 前几天熬夜、喝酒、剧烈运动\n- 体重偏高、脂肪肝\n- 吃了某些药或保健品\n- 病毒性肝炎等其他肝病\n\n**怎么看严重不严重**\n- 升高了多少：轻微超出，还是高出参考范围好几倍\n- 是不是反复升高：复查后是否还高\n- 其他指标：AST、胆红素、肝胆B超、乙肝/丙肝检查等\n\n**下一步**\n1. 把报告上的数值和参考范围对一下，可以发给我帮你看懂字面意思。\n2. 复查前几天别喝酒、别熬夜、别剧烈运动，最好空腹。\n3. 带着报告去消化内科或肝病科，让医生判断。\n\n如果出现皮肤或眼睛发黄、尿色很深、明显乏力恶心、右上腹痛，别等复查，尽快就医。\n\n📇 **行话卡**\n- **转氨酶升高**：肝细胞可能受过刺激，需要结合其他检查看。｜问医生时可以说：「我 ALT 轻度升高，需要复查或做进一步检查吗？」\n- **下一个最该学的词**：**参考范围**（报告上每项指标\"正常\"的区间，不同医院可能略有差别）",
+ "result": "[END]",
+ "session_id": "127e34cf-f5df-4991-bcfe-a491648e96fa",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1446,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1446,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1446,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1446
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005838,
+ "error": null
+}

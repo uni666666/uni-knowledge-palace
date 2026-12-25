@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样**（行政 → 人事，改写示例）：\n- 原：负责公司日常行政事务，协助接待、采购、文件整理\n- 改：统筹 [补充：人数] 人规模公司的行政后勤，承担入离职资料归档、考勤汇总、会议与接待安排\n- 改：建立 [补充：某项] 台账，使 [补充：某事] 效率提升 [补充：数据]\n\n**我猜的**：你没做过正式 HR 岗，要把行政里和人事沾边的活（入离职、考勤、招聘协助、员工活动）提到前面。\n\n**第 1 题：你想怎么改？**\nA. 转岗型简历（把行政经历按人事相关度重写，突出相关职责）\nB. 只润色语句（不动结构）\nC. 从零按人事模板重排\nD. 先帮我挖经历（我一条条问你）\nE. 其他：直接说\n\n💡 转岗型简历 = 经历不变、重点换成目标岗位要的，写上能防止 AI 把你写成纯行政。\n\n**第 2 题：你手上有什么？**\nA. 我把现有简历文字贴过来（推荐）\nB. 没写好，我口述\nC. 只有岗位要求（JD）\nD. 简历和 JD 都有\nE. 其他：直接说\n\n💡 JD = 招聘岗位描述，写上能防止简历写得和岗位不对口。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "66c9758d-8c4f-4fce-b68e-785eda35ca46",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1336,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1336,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1336,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1336
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0056664,
+ "error": null
+}

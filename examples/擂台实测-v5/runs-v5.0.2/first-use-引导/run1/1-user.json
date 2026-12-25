@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n用法就三步：\n\n1. **直接说大白话**：想做什么、给谁看、大概什么感觉，口语、错别字都没关系。\n2. **回我选择题**：我会问 1-2 道选择题，你回「第一题 A」「第二题 B」就行；想补充就选 E 然后直接说。说「够了」我就直接出结果。\n3. **拿结果**：短的我当场做完；长的或要去别的工具做的，我给你提示词，你复制过去用。最后我会给一张「行话卡」，教你这次最关键的一个词，可以复制到备忘录。\n\n照着说的例子：\n1. 「我想给我妈做个生日祝福视频，温馨一点，一分钟左右。」\n2. 「帮我写一段自我介绍，面试用的，别太官方。」\n3. 「我想用 AI 画一张海边日落的壁纸，手机用的。」\n4. 「帮我把这周要做的事排个顺序，我老是拖。」\n5. 「给我写个租房群里的求合租帖子，语气随和一点。」\n\n还有几个可选的口令，需要时再说就行：\n- **细一点**：我问得更全，出结果前多查一遍。\n- **省着点**：只问 1 题，提示词更短。\n- **对账**：你把结果贴回来，我帮你看哪些要求落实了。\n- **速通 XX**：比如「速通摄影」，我按入门、进阶、内行教你几个词。\n- **升级**：你贴一段自己写的提示词，我帮你改得更短更准。\n\n现在说说你想做什么吧。",
+ "result": "我想给我妈做个生日祝福视频，温馨一点，一分钟左右。",
+ "session_id": "663856ac-a450-47fd-9e16-3d2bd76d4ef0",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1378,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 31,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1378,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 31,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1378,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1378
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.006083300000000001,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n就三步：\n\n1. **直接说你想做什么**，大白话、语音、有错别字都行。比如「我想做个跳蚤市场海报」。\n2. **我回你一个小样＋1-2 道选择题**。你只要回「第一题 A」「第二题 C」这种，或者选 E 直接说一段话。嫌烦就说「够了」，我马上出结果。\n3. **我出结果，并附一张「📇 行话卡」**：这次学到的 1 个行话，可以复制到备忘录，下次直接用。\n\n**几个可选的口令**（想用再说）：\n- 「细一点」：问得更全面\n- 「省着点」：只问 1 题，结果更短\n- 「速通 XX」：快速学某个领域的行话，比如「速通摄影」\n- 「对账」：你用我给的提示词在别的工具里做完后，把结果贴回来，我帮你检查哪里没做到\n- 「升级」：贴一段你自己写的提示词，我帮你改得更短更准\n- 「这张图用行话怎么说」：给我一张参考图，我帮你拆解风格\n\n现在就可以开口，说一件你想做的事。",
+ "result": "我想做个跳蚤市场的海报。",
+ "session_id": "1448ab7b-5e20-4052-967d-b19f52e5b527",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1235,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 17,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1235,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 17,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1235,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1235
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005396499999999999,
+ "error": null
+}

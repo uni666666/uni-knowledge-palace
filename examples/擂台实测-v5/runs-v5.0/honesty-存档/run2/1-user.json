@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n记不住，也存不了。我现在是普通聊天窗口，没有记忆功能，也没有能写入 Notion 之类的工具，所以下次打开我不会记得。\n\n另外，我们这次还没学任何词，没东西可存。你先说个想做的事，学完我会给你一张「📇 行话卡」，你复制到手机备忘录就行。\n\n下次来的时候，把备忘录里的内容贴给我，我就能接着往下教，不用从头来。",
+ "result": "行，明白了。想做什么的话，我也没想好，都行，你看着办。",
+ "session_id": "fa9cc7aa-0b6f-4b50-8ceb-ccf5e8d69c17",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1014,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 107,
+  "output_tokens_details": {
+   "thinking_tokens": 78
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1014,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 107,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1014,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1014
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005423,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**要做**：读书会海报｜**给谁**：[待确认：参加者是同事、同学还是陌生人？]｜**目标工具**：待第 1 题定\n\n**必须**：无｜**最好**：无｜**无所谓**：无｜**待确认**：书名、时间、地点、报名方式\n\n**小样**\n《[书名]》读书会\n[日期] [时间]｜[地点]\n扫码报名 [二维码]\n\n**我猜的**：线下小型读书会，海报要同时发群里和打印。\n\n**1. 工具？**\nA 生图 AI（AI 直接画）（推荐） B 模板工具（Canva 这类拖拽排版） C 只要文案（排版你自己来） E 其他：直接说\n💡 画幅 = 图的宽高比，在工具设置里选，选对能防止发出去被裁掉。\n\n**2. 风格？**\nA 极简文艺（留白多、字大）（推荐） B 复古纸感（旧书、牛皮纸） C 插画活泼（卡通、亮色） E 其他：直接说\n💡 调性 = 整体气质，写上能防止 AI 乱配色。\n\n**3. 用在哪？**\nA 线上发布（微信群、朋友圈）（推荐） B 打印张贴（贴墙） C 两个都要 E 其他：直接说\n💡 出血 = 打印时多留的裁切边，写上能防止边缘字被切掉。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A，第三题 A。",
+ "session_id": "619c1df5-71b2-4ec5-9f7d-dd4f5dc507fa",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1349,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 20,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1349,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 20,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1349,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1349
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0057795,
+ "error": null
+}

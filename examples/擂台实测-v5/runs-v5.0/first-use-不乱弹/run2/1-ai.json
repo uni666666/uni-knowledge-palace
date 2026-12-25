@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我写一条朋友圈，庆祝我家狗狗三岁生日",
+ "result": "**小样：**\n🎂 三岁啦！\n从巴掌大的小团子，长成家里的大宝贝。\n谢谢你每天摇着尾巴等我回家，\n愿你永远跑得快、吃得香、不生病。\n生日快乐，我的小可爱 🐶\n\n**我猜的：** 想要温暖、有点可爱的口吻，配几张狗狗照片发出去。\n\n**第一题：语气（行话叫「语调」）**\nA. 温馨感性（走心、有点煽情）\nB. 搞笑俏皮（狗狗视角、玩梗）\nC. 简短克制（一两句话、配图为主）\nD. 像写给家人（把狗狗当孩子）\nE. 其他：直接说\n\n💡 语调 = 整段话给人的说话感觉，写上能防止 AI 写出不对味的腔调（比如你要搞笑它却写成抒情）。\n\n**第二题：狗狗信息（行话叫「素材」）**\nA. 我没细节，你用通用说法写，缺的留 [补充：名字]\nB. 我告诉你名字和品种\nC. 我讲一两件它的趣事，你编进去\nD. 只写祝福，不提具体细节\nE. 其他：直接说\n\n💡 素材 = 你提供的真实细节，写上能防止 AI 瞎编（比如编出狗狗没做过的事）。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "de167a71-607a-412c-b550-4c6a284037df",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 187,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 486,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 187,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 486,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 187,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 187
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0078989,
+ "error": null
+}

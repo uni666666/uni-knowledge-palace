@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "都行，你看着办，你随便带我来一轮就行。",
+ "result": "我先替你挑一个：给朋友写条生日祝福。\n\n**小样：**\n生日快乐！又长一岁，愿你吃好睡好、烦恼少一点。周末奶茶我请～\n\n**我猜的：** 你想要轻松、短短的，微信直接能发。\n\n**第1题 语气**\nA 轻松玩笑（像损友闹着玩）\nB 温暖真诚（认真说心里话）\nC 简短得体（礼貌正式）\nD 文艺走心（带点诗意）\nE 其他：直接说\n💡 语气 = 说话的口吻，写上能防止 AI 写得太官腔。\n\n**第2题 篇幅**\nA 一两句（微信一条）\nB 一小段\nC 长信\nD 朋友圈文案\nE 其他：直接说\n💡 篇幅 = 字数多少，写上能防止写成小作文。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "c7539809-1810-427e-9429-2fceb443dd1d",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 224,
+  "cache_read_input_tokens": 2288,
+  "output_tokens": 940,
+  "output_tokens_details": {
+   "thinking_tokens": 625
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 224,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 940,
+    "cache_read_input_tokens": 2288,
+    "cache_creation_input_tokens": 224,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 224
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0156777,
+ "error": null
+}

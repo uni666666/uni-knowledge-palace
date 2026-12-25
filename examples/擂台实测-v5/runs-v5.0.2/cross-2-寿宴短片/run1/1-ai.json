@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "下个月我爸六十大寿，我想做个视频在寿宴上放，就是回忆他这辈子的那种，要感人一点。我手上有一堆照片，还有几段家里人录的视频。但我从来没剪过视频，不知道从哪下手，你教教我怎么弄。",
+ "result": "我猜的：3-5 分钟，照片按年代排，配一首慢歌，中间穿插家人的视频祝福。\n\n**第一题 工具**\nA 剪映手机版（推荐）｜B 剪映电脑版｜C 其他软件｜E 其他：直接说\n💡 画幅 = 画面比例，选错放大屏会有黑边\n\n**第二题 讲法**\nA 时间线（按年代讲一生）（推荐）｜B 主题篇章（按性格、故事分段）｜E 其他：直接说\n💡 时间线 = 按年代排，写上能防止画面乱跳\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "298db25f-a3f4-4fe7-a5da-2a7f9c7be05c",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1865,
+  "cache_read_input_tokens": 1959,
+  "output_tokens": 755,
+  "output_tokens_details": {
+   "thinking_tokens": 526
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1865,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 755,
+    "cache_read_input_tokens": 1959,
+    "cache_creation_input_tokens": 1865,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1865
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0616425,
+ "error": null
+}

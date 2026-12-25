@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A，够了。\n够了，出结果吧。",
+ "result": "**成品（微信私聊，礼貌简洁）**\n\n> 领导好，我因[补充：原因]，想请[补充：日期，如 12月26日]的假，共[补充：天数]。手头的[补充：工作事项]已安排好/交接给[补充：同事]，如有急事可以电话联系我。不好意思给您添麻烦了，望批准，谢谢！\n\n假设并标出：\n- 假设你已经把工作安排好了，没安排的话把这句改成「我会在请假前把工作处理完」。\n- 原因可以只写「个人原因」或「家中有事」，不必细说，按你和领导的熟悉程度定。\n\n📇 **行话卡**（建议复制到备忘录，加日期）\n- **语域**：说话的正式程度｜提示词里这么写：「语域：礼貌简洁，微信私聊给直属领导」\n- 下一个最该学的词：**约束**（字数、格式这类限制，比如「80 字以内」）",
+ "session_id": "21f1efa6-be7c-43b5-b6ec-2b3f9cf2ec13",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 844,
+  "cache_read_input_tokens": 2798,
+  "output_tokens": 622,
+  "output_tokens_details": {
+   "thinking_tokens": 295
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 844,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 622,
+    "cache_read_input_tokens": 2798,
+    "cache_creation_input_tokens": 844,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 844
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0251674,
+ "error": null
+}

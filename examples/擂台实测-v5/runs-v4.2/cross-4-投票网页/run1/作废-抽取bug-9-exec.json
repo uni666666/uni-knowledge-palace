@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "create table votes (\n  id bigint generated always as identity primary key,\n  device_id text not null unique,\n  choice int not null check (choice between 0 and 4),\n  created_at timestamptz default now()\n);\nalter table votes enable row level security;\ncreate policy \"anyone can insert\" on votes for insert to anon with check (true);\ncreate policy \"anyone can read\" on votes for select to anon using (true);",
+ "result": "这段 SQL 能正常运行，但没有附带问题，我就直接指出几个值得改的地方。\n\n## 主要问题\n\n1. **`device_id` 由客户端提供，防刷票基本无效。** 任何人都可以用随机字符串反复插入，`unique` 约束拦不住。\n2. **匿名用户可以读取整张表。** 这会暴露所有人的 `device_id` 和选择。知道某个 `device_id` 的人可以推断出对应的投票，而且读表本身也不是展示结果的最佳方式。\n3. **`created_at` 可以为空。** 建议加 `not null`。\n4. **角色问题。** 如果使用 Supabase 匿名登录（`signInAnonymously`），这些用户的角色是 `authenticated`，不是 `anon`，现有策略对他们不生效。\n\n## 改进方案（使用 Supabase 匿名登录）\n\n```sql\ncreate table votes (\n  id bigint generated always as identity primary key,\n  user_id uuid not null unique default auth.uid() references auth.users(id) on delete cascade,\n  choice int not null check (choice between 0 and 4),\n  created_at timestamptz not null default now()\n);\n\nalter table votes enable row level security;\n\n-- 只允许已登录（含匿名登录）用户为自己投一票\ncreate policy \"insert own vote\" on votes\n  for insert to authenticated\n  with check (user_id = auth.uid());\n\n-- 只能看到自己的那一票\ncreate policy \"read own vote\" on votes\n  for select to authenticated\n  using (user_id = auth.uid());\n\n-- 公开的汇总结果，不暴露个人数据\ncreate function vote_counts()\nreturns table (choice int, total bigint)\nlanguage sql\nsecurity definer\nset search_path = public\nas $$\n  select choice, count(*) from votes group by choice order by choice;\n$$;\n\nrevoke all on function vote_counts() from public;\ngrant execute on function vote_counts() to anon, authenticated;\n```\n\n前端调用 `supabase.rpc('vote_counts')` 即可获取各选项票数。\n\n## 说明\n\n- 匿名登录的用户 ID 由服务端签发，比客户端自己生成的 `device_id` 可靠得多。不过用户清除缓存后仍可重新获得新身份，所以它只能提高刷票门槛，不能杜绝。如果需要严格防刷，要结合登录、验证码（Supabase Auth 支持 Captcha）或 IP 限流。\n- 如果你只是做一个轻量的小投票、不在意刷票，原写法也可以用，但至少应去掉 `select` 策略，改用上面的汇总函数。\n- 没有 `update` 和 `delete` 策略，意味着投票后不能修改或撤回，这通常符合预期。\n\n如果你想要的是别的方向，比如前端调用代码、防刷方案或迁移脚本，告诉我就行。",
+ "session_id": "2f955c9b-1184-4b4f-8ae0-a080c06802d3",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 773,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1273,
+  "output_tokens_details": {
+   "thinking_tokens": 303
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 773,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1273,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 773,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 773
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0159665,
+ "error": null
+}

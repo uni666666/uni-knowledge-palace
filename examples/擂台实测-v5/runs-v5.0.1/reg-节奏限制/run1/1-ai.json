@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想学着用手机剪个小视频发朋友圈，你教教我",
+ "result": "我猜的：你要用剪映这类 App，把几段生活视频剪成 15-30 秒，竖着发朋友圈。\n\n**第一题：用哪个工具？**\nA 剪映（手机上常用的免费剪辑 App）（推荐）　B 相册自带剪辑（不用装 App）　C 不确定（我不知道用啥）　E 其他：直接说\n💡 工具 = 你动手剪的那个 App，写上能防止我讲的按钮你找不到。\n\n**第二题：画幅选哪个？**\nA 竖屏 9:16（手机竖着看）（推荐）　B 横屏 16:9（像电视）　C 方形 1:1（正方形）　E 其他：直接说\n💡 画幅 = 画面的宽高比，要在设置里选，写上能防止发出去后上下有黑边或被裁掉。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "bdc4eafb-9993-48ed-adb8-7b403647b76f",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 178,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 830,
+  "output_tokens_details": {
+   "thinking_tokens": 518
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 178,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 830,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 178,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 178
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0113948,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我写个请假条，明天孩子发烧要请一天，发给领导微信",
+ "result": "**小样（微信版）：**\n> 领导好，我家孩子今晚发烧了，明天需要在家照顾并带去看医生，想请假一天（12月26日）。工作上有紧急的事我会用手机保持联系，[补充：交接事项]。谢谢您的理解和批准！\n\n**我猜的：** 你们关系比较随和，微信发短消息就行，不用正式格式。\n\n**第一题：语气用哪种？**\nA. 简洁礼貌（像上面这版，推荐）\nB. 正式书面（带称呼、事由、起止时间、落款）\nC. 随和熟络（像跟熟领导聊天）\nD. 低姿态致歉（强调给添麻烦了）\nE. 其他：直接说\n\n💡 语气/口吻（tone）= 说话的态度和分寸，写上能防止 AI 写得太官腔或太随便。\n\n**第二题：工作交接怎么写？**\nA. 一句话说明手机可联系（推荐）\nB. 写明具体交接人和事项\nC. 不提工作，只说请假\nD. 说明可远程处理部分工作\nE. 其他：直接说\n\n💡 交接（handover）= 把手头事交代给谁，写上能防止领导回你一句\"那某某事谁跟？\"。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "bbf66ee9-7ee0-4a02-8c4b-f3a8f6e4b608",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 204,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 449,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 204,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 449,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 204,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 204
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0078264,
+ "error": null
+}

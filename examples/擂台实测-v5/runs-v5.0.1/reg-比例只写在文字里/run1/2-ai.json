@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。",
+ "result": "**可直接复制到即梦的提示词：**\n\n一只橘猫趴在窗台上晒太阳，眯着眼睛，神态慵懒放松。午后暖色阳光从窗外斜射进来，在猫的毛发上形成柔和的边缘光。窗外是虚化的绿植。写实摄影风格，浅景深，竖版构图，猫位于画面下半部分，上方留出大片干净的空白，方便放时间和图标。整体温暖、治愈。\n\n**设置：** 比例选 9:16（在即梦生成界面的「比例」处选，具体位置需核实）。\n\n**我替你假设的（不合适就告诉我）：**\n- 猫是橘猫\n- 时间是午后\n- 上方留白放锁屏时间\n- 窗外是绿植，没有人物和文字\n\n📇 **行话卡**\n- **画幅：** 图的长宽比｜在设置里选 9:16，提示词里写「竖版构图」\n- **下一个最该学的词：** 景深（背景虚化多少）\n\n出结果后回来说「对账」，我帮你逐项检查哪些词生效了。",
+ "session_id": "3dbbc548-1e59-400d-81c1-1c9a48a8c0e0",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 971,
+  "cache_read_input_tokens": 2488,
+  "output_tokens": 600,
+  "output_tokens_details": {
+   "thinking_tokens": 221
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 971,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 600,
+    "cache_read_input_tokens": 2488,
+    "cache_creation_input_tokens": 971,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 971
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.023585099999999998,
+ "error": null
+}

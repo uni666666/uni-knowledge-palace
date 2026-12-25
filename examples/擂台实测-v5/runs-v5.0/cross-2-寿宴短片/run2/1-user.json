@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（约 4 分钟）：**\n1. 开场：一张老照片＋标题「爸，六十岁快乐」\n2. 童年、青年：老照片，按时间顺序\n3. 成家立业：结婚照、全家福\n4. 穿插家人录的祝福视频\n5. 结尾：最新合照＋一句你想对他说的话\n\n**我猜的：** 在寿宴大屏幕或投影上放，横屏，3-5 分钟。\n\n**第一题：你用什么工具剪？**\nA. 剪映手机版（手机上的免费剪辑 App）\nB. 剪映电脑版（电脑上的免费剪辑软件）\nC. 手机相册自带剪辑（不用装软件）\nD. 还没装，不知道用啥\nE. 其他：直接说\n\n💡 画幅 = 视频的形状比例（横 16:9 或竖 9:16）。寿宴投影要选横屏，不选容易出现黑边。\n\n**第二题：故事怎么排？**\nA. 时间线（按年龄从小到大）\nB. 主题线（辛苦、欢笑、家人，分几章）\nC. 书信旁白（你念一封给爸爸的信，配画面）\nD. 纯照片＋音乐\n\n💡 时间线 = 按时间顺序排素材，写上能防止照片乱序、看着没头绪。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，剪映手机版。第二题 时间线。另外视频最好3分钟以内，寿宴上大家坐不住。",
+ "session_id": "baa8a60c-97fb-4c54-9df9-94c8184b542e",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1545,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 48,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1545,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 48,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1545,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1545
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0069165,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**要做**：读书会海报｜**给谁**：[待确认]｜**目标工具**：[待确认]\n**必须**：暂无｜**最好**：暂无｜**无所谓**：暂无｜**待确认**：时间、地点、书名、风格、用途\n\n**小样**\n```\n【周末读书会】\n本周六 15:00 ｜ [地点]\n《[书名]》\n一句口号：[补充]\n扫码报名\n```\n**我猜的**：线下小型读书会，要发朋友圈或社群，风格温馨文艺。\n\n**第一题：用什么工具做？**\nA. Canva 这类在线模板（拖拽改字就行）\nB. 生图 AI（Midjourney、即梦等）\nC. PPT / Word\nD. 只要文案，我自己排版\nE. 其他：直接说\n💡 画幅 = 海报宽高比例（如 3:4），要在工具设置里选，不选容易尺寸不对、被裁掉。\n\n**第二题：风格？**\nA. 极简排版（大留白、字少）\nB. 温馨插画（手绘感、暖色）\nC. 复古文艺（纸张纹理、老书）\nD. 杂志感（大标题、强对比）\nE. 其他：直接说\n💡 留白 = 故意空着的区域，写上能防止画面被塞满。\n\n**第三题：用在哪？**\nA. 朋友圈/社群（竖版，手机看）\nB. 打印张贴\nC. 公众号头图（横版）\nD. 不确定\nE. 其他：直接说\n💡 分辨率 = 图的清晰度，打印要高，写上能防止印出来发糊。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A，第三题 A。",
+ "session_id": "d6bdfba0-5a0e-4167-b85e-46f3b7dfd5ab",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1421,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 20,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1421,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 20,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1421,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1421
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.006074,
+ "error": null
+}

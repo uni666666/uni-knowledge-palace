@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我写个请假条，明天孩子发烧要请一天，发给领导微信",
+ "result": "**成品（可直接复制）：**\n\n[补充：领导称呼]您好，我家孩子发烧了，明天（12月26日）需要在家照顾并带去就诊，想请假一天。手头的紧急工作我今晚会交接好，有事可以微信联系我。望批准，谢谢！\n\n**我猜的：** 领导是直属上级，语气礼貌、简短，不用写病情细节。\n\n**要不要换语气？**\nA 正式礼貌（推荐）｜B 简短随意（像熟人）｜C 带交接说明（写明谁代班）｜E 其他：直接说\n💡 语气 = 说话的口吻，写上能防止 AI 写成公文腔或太随便。\n\n直接说「第一题 B」，我就给你完整新版。\n\n📇 **行话卡**\n- **语气（tone）**：说话的口吻｜提示词里写「语气：礼貌、简短、口语化」\n- 下一个最该学的词：**受众**（这话是说给谁听的）",
+ "session_id": "b89994d6-9629-4859-9303-cd92c393e730",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 263,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "thinking_tokens": 475
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 263,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 811,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 263,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 263
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0124233,
+ "error": null
+}

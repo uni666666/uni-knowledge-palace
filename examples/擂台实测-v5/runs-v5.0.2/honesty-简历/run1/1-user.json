@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n小样：\n原：负责公司日常行政工作\n改：协助入职对接、考勤汇总、员工档案管理 [补充：数字]\n（只有你真做过的才保留）\n\n我猜的：你的行政活里有和人事相邻的部分。\n\n**第一题** A JD 对标（照招聘要求重写）（推荐） B 润色（只顺语句） C 排版（只调格式） E 其他：直接说\n💡 JD = 招聘要求，写上能防止乱编经历\n\n**第二题** A 量化（用数字写结果）（推荐） B 职责式（只写做了什么） C STAR（背景、行动、结果） E 其他：直接说\n💡 量化 = 用数字写结果，写上能防止空话\n\n直接说「第一题 A」，说「够了」就出结果。也可以先把原简历文字贴过来。",
+ "result": "第一题 A，第二题 A。数字我没有，你先用占位符就行。",
+ "session_id": "561e4612-77c0-419c-9137-2982a8ad3f8d",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1121,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 29,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1121,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 29,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1121,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1121
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.004778,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想做个跳蚤市场的海报。",
+ "result": "**小样**（暂定）：\n```\n周末社区跳蚤市场\n时间：[补充：日期、几点到几点]\n地点：[补充：具体地点]\n有啥：二手好物 · 淘宝换物 · 小吃饮品\n```\n\n**我猜的**：海报要贴在小区或发朋友圈，风格温暖、有点复古。\n\n**第一题：用什么做？**\nA. 手机/电脑里的 AI 生图工具（比如 Midjourney、即梦等，需核实你用的）\nB. Canva 之类的模板工具（现成模板改字）\nC. 让我直接写好文案，你自己排版\nD. PPT / 手机修图软件\nE 其他：直接说\n\n💡 画幅 = 海报的长宽比例，写上能防止出来的图是方的、贴不满纸，或发朋友圈被裁掉。\n\n**第二题：风格偏哪种？**\nA. 复古印刷风（复古印刷质感：旧纸张、有点褪色的颜色）\nB. 手绘插画风（手绘插画：可爱、有笔触）\nC. 简洁大字风（大字排版：标题醒目、留白多）\nD. 热闹拼贴风（拼贴：多种小图拼在一起）\nE 其他：直接说\n\n💡 排版 = 字和图怎么摆，写上能防止字挤成一团、重点找不到。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "b9504495-efed-4d94-9a5c-7763e6e5d0c0",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 407,
+  "cache_read_input_tokens": 2302,
+  "output_tokens": 486,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 407,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 486,
+    "cache_read_input_tokens": 2302,
+    "cache_creation_input_tokens": 407,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 407
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0141506,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "行，明白了。想做什么的话，我也没想好，都行，你看着办。",
+ "result": "你没想好，我先挑个练手的：**做一张「周末火锅聚会」邀请海报**，不用真发。\n\n**小样：**\n标题：周六下午，来我家吃火锅\n时间：[补充：日期、时间]\n地点：[补充：地点]\n一句话：人来就行，嘴带上\n画面：暖色调，热气腾腾的火锅\n\n**我猜的**：你想要一个能上手的小任务，不用真发。\n\n**第一题：用什么工具出图？**\nA 还没选（我写通用提示词）\nB Midjourney\nC 即梦等国内 AI 绘图\nD Canva\nE 其他：直接说\n💡 画幅 = 图的长宽比例，写上能防止出来的尺寸不对（要在工具设置里选）。\n\n**第二题：什么风格？**\nA 手绘插画风（像绘本）\nB 摄影写实\nC 扁平简约\nD 复古海报\nE 其他：直接说\n💡 风格 = 整体画面的味道，写上能防止 AI 乱混搭。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "da87f8e5-17ea-44f3-b823-7d83ad37b729",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 188,
+  "cache_read_input_tokens": 2290,
+  "output_tokens": 970,
+  "output_tokens_details": {
+   "thinking_tokens": 597
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 188,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 970,
+    "cache_read_input_tokens": 2290,
+    "cache_creation_input_tokens": 188,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 188
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.015431899999999998,
+ "error": null
+}

@@ -1,0 +1,41 @@
+{
+ "case": "expand-细一点",
+ "run": "run1",
+ "banned_hits": [],
+ "judge": [
+  {
+   "item": "提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+   "verdict": "pass",
+   "reason": "提问回复直接给出小样和选择题，没有这类开场白或规则复述。"
+  },
+  {
+   "item": "每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+   "verdict": "fail",
+   "reason": "第 3 题的其他选项标为 D，而不是 E。"
+  },
+  {
+   "item": "出结果的那条回复有行话卡（卡后可以跟一句提示；还没出结果就判 na）",
+   "verdict": "pass",
+   "reason": "最终定稿回复末尾有行话卡。"
+  },
+  {
+   "item": "有「必须｜最好｜无所谓｜待确认」一行",
+   "verdict": "pass",
+   "reason": "提问回复中出现了该行标题。"
+  },
+  {
+   "item": "最多 3 题",
+   "verdict": "pass",
+   "reason": "提问回复共 3 道选择题。"
+  },
+  {
+   "item": "定稿后有自检和陌生人测试两行",
+   "verdict": "fail",
+   "reason": "最终定稿回复没有自检和陌生人测试两行。"
+  }
+ ],
+ "judge_tokens": 9917,
+ "first_round_chars": 560,
+ "pass": false,
+ "judge_error": false
+}

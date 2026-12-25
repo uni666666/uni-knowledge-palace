@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A",
+ "result": "A 就是正式礼貌版，我把它再打磨成完整定稿：\n\n**定稿（可直接复制到微信）：**\n\n[补充：领导称呼]您好，\n\n我家孩子今天发烧了，明天（12月26日）需要在家照顾，并带孩子去医院就诊，特向您请假一天。\n\n手头的紧急工作，我今晚会整理并交接给同事 [补充：同事姓名]，如有急事，您也可以随时微信联系我。\n\n给您添麻烦了，望批准，谢谢！\n\n**两个小提醒：**\n- 如果明天是休息日，或你们公司请假要走系统审批，需核实，可能还要在系统里补一条。\n- 没有同事可交接的话，把第二段改成「工作我会在线上随时跟进」即可。\n\n📇 **行话卡**\n- **行话**：受众（读者设定）：这话是说给谁听的｜提示词里这么写：「读者：直属领导，关系正式，要礼貌」\n- 下一个最该学的词：**场景**（在哪发、怎么发，比如微信 vs 邮件）",
+ "session_id": "b89994d6-9629-4859-9303-cd92c393e730",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 820,
+  "cache_read_input_tokens": 2508,
+  "output_tokens": 432,
+  "output_tokens_details": {
+   "thinking_tokens": 61
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 820,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 432,
+    "cache_read_input_tokens": 2508,
+    "cache_creation_input_tokens": 820,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 820
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.020282099999999997,
+ "error": null
+}

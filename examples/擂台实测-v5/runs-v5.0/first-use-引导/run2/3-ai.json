@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。\n够了，出结果吧。",
+ "result": "**结果：生图 AI 提示词（可直接复制）**\n\n```\n请生成一张「周末读书会」活动海报，竖版 3:4。\n风格：手绘插画风，柔和暖色调（奶油黄、浅橘、淡绿），笔触像绘本，整体温馨。\n画面：窗边的木桌上，几本翻开的书、一杯热茶，旁边有一盏暖黄的小灯，窗外是柔和的傍晚光线。\n文字（排版清晰、居中、易读）：\n主标题：周末读书会\n副标题：带一本你最近在读的书，聊聊最打动你的一句话\n时间：本周六 14:00\n地点：[补充：地点]\n报名：[补充：报名方式]\n文字区域留出足够空白，不要遮挡主画面。\n```\n\n**设置：** 画幅选 3:4 竖版（需核实：不同工具的位置不同，通常在生成界面的「比例／尺寸」里选；Midjourney 在提示词末尾加 `--ar 3:4`）。\n\n**我替你假设的（可改）：**\n- 时间写成「本周六 14:00」，是我照小样假设的，[补充：确认具体日期和时间]\n- 色调选了暖色，因为你要温馨\n- 生图 AI 写中文字容易出错或缺笔画。如果字不对，可以让它只出画面、留白，再用 Canva 或手机加字。\n\n---\n\n📇 **行话卡**\n\n- **本次最关键的词：** 画幅（Aspect Ratio）｜图的长宽比例｜提示词里写「竖版 3:4」，并在工具设置里选好\n- **下一个最该学的词：** 留白（Negative Space）｜画面里故意空出来放字的地方｜写「文字区域留出空白，不遮挡主画面」\n\n出图后回来说「对账」，把结果（或描述）贴给我，我帮你检查哪里没做到。",
+ "session_id": "e219240d-bdf8-470c-825e-5e53c188b1c2",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 512,
+  "cache_read_input_tokens": 2652,
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 512,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 651,
+    "cache_read_input_tokens": 2652,
+    "cache_creation_input_tokens": 512,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 512
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.022222400000000003,
+ "error": null
+}

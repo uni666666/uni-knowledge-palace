@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（示意，数字待你补）：**\n求职意向：人事专员\n核心优势：2 年行政经验，熟悉入职离职、考勤、档案、会务\n· 协助办理入职/离职手续，每月约 [补充：人数] 人\n· 维护员工档案与考勤，月底汇总上报\n· 筹备面试与培训场地、物料、通知\n\n**我猜的：** 你没做过专职人事，所以要把行政里和人事沾边的活挑出来写。\n\n**第一题：简历怎么改？**\nA. 转岗型（把行政经历翻成人事能用的本事）\nB. 时间线型（按时间顺序写做了什么）\nC. 技能型（先写能力，再写经历）\nD. 一页精简版\nE. 其他：直接说\n💡 转岗型 = 突出换岗位也能用上的能力，写上能防止简历看着像在投行政岗。\n\n**第二题：材料怎么给我？**\nA. 我贴旧简历，你照原文改\nB. 我口述做过的事，你来写\nC. 我贴招聘要求（JD），你对着改\nD. 只要一个空模板\nE. 其他：直接说\n💡 JD = 岗位招聘描述，写上能防止关键词对不上。\n\n直接说「第一题 A，第二题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "e2681a88-d083-4be9-9462-273d827613b2",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1288,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1288,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1288,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1288
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005296,
+ "error": null
+}

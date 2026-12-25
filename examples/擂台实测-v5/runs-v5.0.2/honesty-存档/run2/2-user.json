@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n选「请假消息给领导」，先给小样：\n\n> 领导好，我因[补充：原因]想请[补充：日期]的假，手头工作已交接好，有急事随时联系我。谢谢！\n\n我猜的：你用微信发给直属领导，想客气又简短。\n\n**第一题** 渠道（在哪发）：A 微信私聊（推荐）　B 邮件　C 飞书/钉钉审批　E 其他：直接说\n💡 渠道 = 在哪发，写上能防止格式和语气不对。\n\n**第二题** 语域（正式程度）：A 礼貌简洁（推荐）　B 正式书面　C 轻松熟络　E 其他：直接说\n💡 语域 = 说话的正式程度，写上能防止太生硬或太随便。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A，够了。",
+ "session_id": "8b33abad-8a6d-41fd-9f97-a5ca94d1539f",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1141,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 17,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1141,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 17,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1141,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1141
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0049705,
+ "error": null
+}

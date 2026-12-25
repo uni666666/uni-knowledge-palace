@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n小样：\n①开场：最老的一张照片＋一句话\n②中段：按年代放照片，穿插家人祝福视频\n③结尾：全家合影＋「爸，生日快乐」\n\n我猜的：3-5 分钟，钢琴慢曲，横屏放大屏。\n\n**用什么剪？** A 剪映（免费剪辑软件）（推荐） B 手机自带剪辑（相册里的编辑） C Premiere（专业软件） D 还没装 E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止大屏两边出黑边。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，剪映，我只用手机剪。\n\n另外你说 3-5 分钟，太长了，寿宴上大家坐不住，我想 3 分钟以内。",
+ "session_id": "c178965a-6278-44b1-ab63-e324db8d3de4",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1291,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 61,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1291,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 61,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1291,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1291
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0060132,
+ "error": null
+}

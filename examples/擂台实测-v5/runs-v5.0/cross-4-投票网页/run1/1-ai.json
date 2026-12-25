@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我是班长，想做个小网页让全班同学投票，选毕业旅行去哪，大概有五个地方。我不会写代码，听说 AI 能直接帮忙写，你帮我弄一个吧。",
+ "result": "**小样：**\n标题：毕业旅行投票\n○ 地点1 ○ 地点2 … ○ 地点5\n[投票] 按钮\n投完显示各地点票数\n\n**我猜的：** 手机打开，一人一票，投完看结果。\n\n**第一题：票怎么汇总？**\nA 后端（网页背后有个统一记票的地方）\nB 纯前端（只有页面，票汇总不了）\nC 现成表单工具（不写网页，直接发链接）\nD 只做演示版\nE 其他：直接说\n\n💡 后端 = 统一记票的地方，写上能防止做出「每人只看到自己那一票」的页面。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "07cfb9d3-7f89-4cf9-abd5-832a6f0a2c42",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 227,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 956,
+  "output_tokens_details": {
+   "thinking_tokens": 714
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 227,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 956,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 227,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 227
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0127994,
+ "error": null
+}

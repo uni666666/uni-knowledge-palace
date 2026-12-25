@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样**（文字版）：\n```\n🎂 小公主 [补充：名字] 的 7 岁生日派对\n时间：[补充]　地点：[补充]\n快来一起玩！回复请联系：[补充]\n```\n\n**我猜的**：竖版手机图，主题可爱明亮，要发微信群给小朋友家长。\n\n**第一题｜用什么工具做？**\nA 生图 AI（推荐，让 AI 画整张图）　B 模板软件（如美图、Canva，套现成版式）　C 让 AI 只画背景（自己再加字）　D 不确定　E 其他：直接说\n💡 画幅 = 图的长宽比例，要在工具设置里选（如 3:4、9:16），写上能防止发微信被裁掉。\n\n**第二题｜什么风格？**\nA 卡通可爱（推荐）　B 童话公主　C 气球彩旗派对风　D 简约清新　E 其他：直接说\n💡 风格词 = 画面整体的味道，写上能防止 AI 随机给你画成偏写实或偏成人的样子。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "85e5a0cc-83b5-4a29-994c-c3fff1853bdf",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1234,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1234,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1234,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1234
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005319900000000001,
+ "error": null
+}

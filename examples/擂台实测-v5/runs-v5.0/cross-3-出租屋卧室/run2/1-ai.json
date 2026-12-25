@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我租的房子卧室太丑了，想改造一下，预算两千块左右，就想住着舒服点、温馨点。你给我出个方案吧，我对这些完全不懂。",
+ "result": "**小样（约2000元）**\n1. 灯光 300：关掉顶灯白光，换暖光台灯＋灯带\n2. 床品 500：四件套＋床尾毯，同色系\n3. 窗帘 400：遮光布帘，挂高一点\n4. 墙面 300：免钉挂画或挂布，不伤墙\n5. 地毯＋小物 500：床边地毯、绿植、抱枕\n\n**我猜的：** 房东不让动墙，你要的是暖、软、不乱。\n\n**第一题：风格**\nA. 奶油风（米白＋浅木色，柔和暖）\nB. 原木日式（木色为主，清爽）\nC. 莫兰迪色（灰粉、灰蓝，安静）\nD. 复古暖黄（偏黄调，怀旧）\nE. 其他：直接说\n💡 色调 = 整体配色方向，写上能防止买回来颜色互相打架。\n\n**第二题：钱先花哪**\nA. 氛围光（暖色小灯）\nB. 软装（床品、窗帘）\nC. 墙面遮盖（挂布、挂画）\nD. 地面（地毯）\nE. 其他：直接说\n💡 软装 = 布艺和摆设这类可替换的东西，写上能防止方案里冒出要装修的项目。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "9a30db61-bc55-434d-b2b2-bc1b8443558c",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 234,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 833,
+  "output_tokens_details": {
+   "thinking_tokens": 368
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 234,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 833,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 234,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 234
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0118079,
+ "error": null
+}

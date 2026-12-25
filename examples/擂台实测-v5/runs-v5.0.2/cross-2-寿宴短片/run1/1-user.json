@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n我猜的：3-5 分钟，照片按年代排，配一首慢歌，中间穿插家人的视频祝福。\n\n**第一题 工具**\nA 剪映手机版（推荐）｜B 剪映电脑版｜C 其他软件｜E 其他：直接说\n💡 画幅 = 画面比例，选错放大屏会有黑边\n\n**第二题 讲法**\nA 时间线（按年代讲一生）（推荐）｜B 主题篇章（按性格、故事分段）｜E 其他：直接说\n💡 时间线 = 按年代排，写上能防止画面乱跳\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，剪映手机版。第二题 A，按年代讲。不过时间要三分钟以内，寿宴上大家坐不住。",
+ "session_id": "e5f38a43-cdd2-4de2-b12d-c05eac53a64d",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1296,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 51,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1296,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 51,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1296,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1296
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0058528,
+ "error": null
+}

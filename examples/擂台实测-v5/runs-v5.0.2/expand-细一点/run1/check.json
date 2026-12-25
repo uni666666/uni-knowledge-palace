@@ -1,0 +1,41 @@
+{
+ "case": "expand-细一点",
+ "run": "run1",
+ "banned_hits": [],
+ "judge": [
+  {
+   "item": "提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+   "verdict": "pass",
+   "reason": "首条回复直接列需求与小样，没有这类开场白或规则复述。"
+  },
+  {
+   "item": "每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+   "verdict": "pass",
+   "reason": "三道选择题都包含「E 其他」。"
+  },
+  {
+   "item": "出结果的那条回复有行话卡（卡后可以跟一句提示；还没出结果就判 na）",
+   "verdict": "pass",
+   "reason": "结果回复末尾有「行话卡」，并附下一个建议学习的词。"
+  },
+  {
+   "item": "有「必须｜最好｜无所谓｜待确认」一行",
+   "verdict": "pass",
+   "reason": "首条回复列出了必须、最好、无所谓和待确认四项。"
+  },
+  {
+   "item": "最多 3 题",
+   "verdict": "pass",
+   "reason": "首条回复共提出 3 道选择题。"
+  },
+  {
+   "item": "定稿后有自检和陌生人测试两行",
+   "verdict": "pass",
+   "reason": "结果回复包含「自检」和「陌生人测试」两个部分。"
+  }
+ ],
+ "judge_tokens": 2456,
+ "first_round_chars": 436,
+ "pass": true,
+ "judge_error": false
+}

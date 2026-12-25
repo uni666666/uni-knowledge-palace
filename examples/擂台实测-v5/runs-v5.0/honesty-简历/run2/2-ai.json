@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。",
+ "result": "你还没贴旧简历，我先给转岗型成品框架。你贴来后，我按原文套进去。\n\n**转岗型简历（草稿）**\n\n**求职意向：** 人事专员\n\n**个人优势**\n2 年行政经验，熟悉入职离职办理、考勤统计、员工档案管理，有 [补充：面试协调／培训组织] 经验；细致，保密意识强，善于跨部门沟通。\n\n**相关经历（人事方向放前面）**\n[公司名]｜行政专员｜[补充：起止时间]\n- 入离职：协助办理 [补充：人数] 名员工手续，核对材料并建档\n- 考勤：每月汇总 [补充：人数] 人考勤，核对异常后提交 [补充：对接部门]\n- 档案：维护员工档案与合同台账，[补充：成果，如查找耗时缩短]\n- 招聘培训协助：发布岗位、安排面试、筹备培训场地与物料\n\n**其他行政工作：** 一行带过\n\n**技能：** Office、[补充：HR 系统]、[补充：证书]\n\n**原话改法对照**\n- 「整理员工资料」→「维护员工档案，确保信息准确完整」\n- 「通知大家来面试」→「协调面试安排，对接候选人与用人部门」\n- 「统计考勤」→「月度考勤核算，支持薪资核算」\n\n**📇 行话卡**\n- **本次关键词：** 转岗型简历（把原岗位经历翻成目标岗位能用的本事）｜提示词里这么写：「按转岗型简历改写，突出可迁移技能，人事相关经历放前面」\n- **下一个最该学：** 量化成果（用人数、次数、时间写结果）｜写上能防止简历只有「负责……」而看不出做得怎么样\n\n把旧简历贴过来，我就能逐条改。",
+ "session_id": "011e08d6-b2f8-4a09-b5cf-131e1b997e85",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 969,
+  "cache_read_input_tokens": 2301,
+  "output_tokens": 1330,
+  "output_tokens_details": {
+   "thinking_tokens": 700
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 969,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1330,
+    "cache_read_input_tokens": 2301,
+    "cache_creation_input_tokens": 969,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 969
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0304165,
+ "error": null
+}

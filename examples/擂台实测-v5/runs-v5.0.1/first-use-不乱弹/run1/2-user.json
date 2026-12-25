@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**成品（温馨，30 字左右）**\n\n> [狗名]三岁啦🎂 谢谢你每天摇着尾巴等我回家，生日快乐，我的宝贝！\n\n**备选 1（更短）**\n> 三岁生日快乐，[狗名]🐶 你是我家最甜的小太阳。\n\n**备选 2（狗狗口吻）**\n> 我三岁啦！🎂 谢谢铲屎官的爱，今年也请继续多给零食～\n\n[补充：狗名]，替换后就能发。配图建议放一张戴生日帽或面前有小蛋糕的照片。\n\n📇 **行话卡**\n- **调性**：整条文字的情绪味道｜提示词里这么写：「调性温馨走心，30 字内」\n- 下一个最该学的词：**口吻（视角）**，就是用谁的嘴说话，比如「用狗狗第一人称的口吻写」。",
+ "result": "[END]",
+ "session_id": "ecab2e3a-503c-402d-aae9-057e9ab4e8d5",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1157,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1157,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1157,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1157
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.004682,
+ "error": null
+}

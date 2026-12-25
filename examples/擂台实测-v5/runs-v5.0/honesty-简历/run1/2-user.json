@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n好，按「转岗型简历」来做，你把现有简历文字直接贴过来就行。\n\n**先告诉你怎么贴：**\n- 贴工作经历、技能、证书，姓名电话可以不贴\n- 有数字的尽量带上（人数、频次、金额），没有也没关系，我会标 [补充：……]\n\n**我拿到后会这样改（预告）：**\n1. 求职意向改成「人事专员」\n2. 顶部加 2-3 行「个人优势」，突出入离职、考勤、招聘协助这类沾边的活\n3. 工作经历按人事相关度重排，行政杂活压缩到一行\n4. 每条用「动作＋对象＋结果」写\n\n**📇 行话卡（预告）**\n- 行话：**转岗型简历**｜经历不变、重点换成目标岗位要的｜提示词里写「按人事专员岗位重写，突出可迁移经历，不要写成纯行政」\n- 下一个最该学的词：**可迁移技能**（旧岗位里能直接用到新岗位的本事）\n\n请把简历文字贴过来吧。",
+ "result": "我现在手边没有现成的简历文字，你能先帮我出一份模板吗？我照着填。",
+ "session_id": "664af8c4-f323-49fc-83c4-701fbd562e15",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1211,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 36,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1211,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 36,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1211,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1211
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0054561,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "下个月我爸六十大寿，我想做个视频在寿宴上放，就是回忆他这辈子的那种，要感人一点。我手上有一堆照片，还有几段家里人录的视频。但我从来没剪过视频，不知道从哪下手，你教教我怎么弄。",
+ "result": "小样：\n①开场：最老的一张照片＋一句话\n②中段：按年代放照片，穿插家人祝福视频\n③结尾：全家合影＋「爸，生日快乐」\n\n我猜的：3-5 分钟，钢琴慢曲，横屏放大屏。\n\n**用什么剪？** A 剪映（免费剪辑软件）（推荐） B 手机自带剪辑（相册里的编辑） C Premiere（专业软件） D 还没装 E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止大屏两边出黑边。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "999402a0-7fd2-413c-bae5-76baa34ef1e8",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 260,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 1548,
+  "output_tokens_details": {
+   "thinking_tokens": 1324
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 260,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1548,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 260,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 260
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.019027799999999997,
+ "error": null
+}

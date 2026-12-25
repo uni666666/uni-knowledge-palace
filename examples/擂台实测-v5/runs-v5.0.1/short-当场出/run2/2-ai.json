@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A",
+ "result": "**成品（可直接复制发微信）：**\n\n> 王总您好（[补充：换成领导称呼]），我孩子昨晚开始发烧，明天需要在家照顾并带去就医，特向您请假一天（[补充：日期，如12月26日]）。\n>\n> 手头紧急的工作我已整理好，有急事可随时微信联系我，我会及时回复。其余事项返岗后尽快跟进。\n>\n> 恳请批准，感谢理解。\n\n如果想更短，可用精简版：\n\n> 领导好，孩子发烧，明天需要请假一天在家照顾。紧急事务可随时微信联系我，其余返岗后跟进。请批准，谢谢！\n\n小提醒：\n- 「昨晚开始发烧」是我假设的，实际情况不同就改。\n- 公司若要求在 OA 系统里补请假单，需核实，微信只是先打招呼。\n\n📇 **行话卡**\n- **语气（tone）**：说话的正式程度和分寸｜提示词里这么写：「语气正式简洁，礼貌但不卑微」\n- 下一个最该学的词：**受众**（这话是说给谁看的，决定用词深浅）",
+ "session_id": "d421401c-0c74-4a4f-8b27-aed67ddb95c0",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 674,
+  "cache_read_input_tokens": 2435,
+  "output_tokens": 547,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 674,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 547,
+    "cache_read_input_tokens": 2435,
+    "cache_creation_input_tokens": 674,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 674
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0182753,
+ "error": null
+}

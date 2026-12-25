@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n没回的我按常见情况定了，标了「假设」，你改一处就行。\n\n**读书会海报定稿（3:4 竖版，米白底，深灰字，点缀色墨绿）**\n\n**文案**\n- 主标题：周末读书会\n- 副标题：带上你的书，慢慢聊\n- 本期共读：《[补充：书名]》\n- 时间：[补充：周几 · 时段]\n- 地点：[补充：具体地址]（假设：线下）\n- 报名：扫码报名 ▢［补充：二维码］｜咨询请加 [补充：联系人微信]（假设：二维码加联系人双保险）\n\n**版面**\n1. 四周留白不少于 1/6，不放照片，最多一个书本线条图标。\n2. 上方：「周末读书会」全图最大，粗体，左对齐。\n3. 中间：副标题，小一号细体，下面一条细线。\n4. 中下：书名、时间、地点三行，字号相同，左对齐，只有时间用墨绿。\n5. 右下：二维码，旁边小字「扫码报名」，联系人微信放在二维码下方，最小字号。\n6. 所有文字沿同一条左边线对齐。\n\n**还需要你补的**：书名、时间、地点、二维码、联系人微信。补完直接填进上面的 [补充] 就能拿去排版。\n\n📇 **行话卡**\n- 行话：**信息层级**：谁大谁小、谁先被看到｜提示词里这么写：「标题最大，时间地点次之，其余信息再小一级」\n- 下一个最该学的词：**对齐网格**：元素按固定的线排整齐｜提示词里这么写：「所有文字左对齐，沿同一条垂直线」",
+ "result": "[END]",
+ "session_id": "6038df69-f088-4f82-95c9-5a9124d0d67e",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1430,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1430,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1430,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1430
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0057740000000000005,
+ "error": null
+}

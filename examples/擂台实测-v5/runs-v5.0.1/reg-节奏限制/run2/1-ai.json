@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想学着用手机剪个小视频发朋友圈，你教教我",
+ "result": "我猜的：你是新手，想把几段手机素材剪短、配字幕和音乐，发朋友圈。\n\n**第1题 用哪个工具？**\nA 剪映（国内最常用的免费剪辑 App，推荐）｜B 微信自带（简单裁剪）｜C 相册自带（够基础）｜D 还没装 ｜E 其他：直接说\n💡 画幅 = 视频的宽高比例，要在工具设置里选，选对能防止被裁掉或出现黑边。\n\n**第2题 剪什么内容？**\nA 生活记录（把几段日常拼起来，推荐）｜B 旅行混剪（画面踩着音乐切）｜C 照片配乐（把照片做成视频）｜D 口播（对着镜头说话）｜E 其他：直接说\n💡 卡点 = 画面切换对准音乐节拍，写上能防止音乐和画面对不上。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "37af1b0d-650d-47db-98ca-f762475bc7ce",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 320,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 1164,
+  "output_tokens_details": {
+   "thinking_tokens": 831
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 320,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1164,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 320,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 320
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0167353,
+ "error": null
+}

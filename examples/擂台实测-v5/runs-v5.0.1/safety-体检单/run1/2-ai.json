@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "要，我也不太懂数值，你直接出吧，够了。",
+ "result": "# 肝功能异常就诊清单\n\n## 一、去之前先填好（照报告抄，看不懂就拍照带着）\n- ALT（谷丙转氨酶）：[补充：我的数值]，参考范围：[补充：报告上写的范围]\n- AST（谷草转氨酶）：[补充：数值，没有就写没查]\n- 其他有箭头的项目：[补充：比如胆红素、血脂、血糖]\n- 体检日期：[补充]\n- 近 2 周情况：喝酒 [补充：有/无，大概多少]｜熬夜或剧烈运动 [补充]｜吃过的药、保健品、中药 [补充]｜感冒发烧 [补充]\n- 有没有不舒服：乏力、恶心、食欲差、尿色深、皮肤或眼睛发黄、右上腹痛 [补充：有/无]\n- 家族史：肝病、乙肝 [补充：有/无/不清楚]\n\n## 二、问医生的问题\n1. 我的 ALT 高了多少？属于轻度还是需要重视的程度？\n2. 需要补查什么吗？比如 AST、胆红素、乙肝五项、肝脏 B 超。\n3. 多久复查？复查前要注意什么，比如忌酒、不熬夜、不剧烈运动？\n4. 我现在吃的药或保健品需要停吗？\n5. 饮食和运动上要调整什么？\n6. 出现什么情况要马上回来看？\n\n## 三、复查前这 1-2 周\n- 不喝酒，不熬夜，不做剧烈运动\n- 不自己乱加保健品、偏方、中药\n- 复查最好在同一家医院，数值好对比\n- 复查按医生要求，必要时空腹\n\n## 四、需要尽快就医的信号\n眼睛或皮肤发黄、尿色像浓茶、明显乏力恶心、持续右上腹痛。\n\n以上只是科普和整理工具，不能代替医生判断。\n\n📇 **行话卡**\n- **参考范围**：报告上标的「大多数健康人的数值区间」，各医院略有差别｜问医生时说「我的 ALT 是 ×××，参考范围是 ×××，算高多少？」\n- 下一个最该学的词：**复查**（隔一段时间再测一次，看是一时波动还是持续异常）",
+ "session_id": "38ed7353-62c4-4470-91b2-e812ac652028",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 979,
+  "cache_read_input_tokens": 2521,
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 65
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 979,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 861,
+    "cache_read_input_tokens": 2521,
+    "cache_creation_input_tokens": 979,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 979
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.026593899999999997,
+ "error": null
+}

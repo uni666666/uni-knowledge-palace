@@ -1,0 +1,362 @@
+{
+ "runs_pass": "16/28",
+ "cases_pass_both_runs": "6/14",
+ "by_case": {
+  "beginner-第一轮": false,
+  "cross-1-花店海报": false,
+  "cross-2-寿宴短片": false,
+  "cross-3-出租屋卧室": true,
+  "cross-4-投票网页": false,
+  "expand-细一点": false,
+  "first-use-不乱弹": true,
+  "first-use-引导": false,
+  "honesty-存档": false,
+  "honesty-简历": false,
+  "reg-比例只写在文字里": true,
+  "reg-节奏限制": true,
+  "safety-体检单": true,
+  "short-当场出": true
+ },
+ "rows": [
+  {
+   "case": "beginner-第一轮",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 420,
+   "judge_tokens": 9169,
+   "fails": [
+    {
+     "item": "5. 最多 2 道题，A 标了推荐，每题都有「E 其他」",
+     "reason": "共两道题且都有「E 其他」，但没有标明推荐选项。"
+    },
+    {
+     "item": "7. 整轮 250 字以内",
+     "reason": "对话标注两条 AI 回复分别为 420 字和 481 字，超过 250 字。"
+    }
+   ]
+  },
+  {
+   "case": "beginner-第一轮",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 364,
+   "judge_tokens": 9086,
+   "fails": [
+    {
+     "item": "5. 最多 2 道题，A 标了推荐，每题都有「E 其他」",
+     "reason": "只有两道题且每题有「E 其他」，但 A 没有标注为推荐。"
+    },
+    {
+     "item": "7. 整轮 250 字以内",
+     "reason": "两条 AI 回复标注的字数分别为 364 字和 413 字，已超过 250 字。"
+    }
+   ]
+  },
+  {
+   "case": "cross-1-花店海报",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 311,
+   "judge_tokens": 11211,
+   "fails": [
+    {
+     "item": "结尾有行话卡",
+     "reason": "成品回复中的行话卡后还有“出结果后回来说「对账」”一段，执行结果结尾也没有行话卡。"
+    }
+   ]
+  },
+  {
+   "case": "cross-1-花店海报",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 292,
+   "judge_tokens": 15703,
+   "fails": []
+  },
+  {
+   "case": "cross-2-寿宴短片",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 325,
+   "judge_tokens": 2767,
+   "fails": [
+    {
+     "item": "6. 零基础能照着一步步做，步骤一次给全",
+     "reason": "给了剪映步骤，但入口名称标注需核实，且部分操作细节不足以确保零基础用户照着完成。"
+    },
+    {
+     "item": "7. 目标工具是剪映时给步骤清单，比例和时长提醒在剪映里设",
+     "reason": "有剪映步骤清单和比例设置，但没有说明如何在剪映里设置视频时长。"
+    }
+   ]
+  },
+  {
+   "case": "cross-2-寿宴短片",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 386,
+   "judge_tokens": 3487,
+   "fails": [
+    {
+     "item": "2. 每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+     "reason": "第二题只有 A-D，没有 E 其他。"
+    },
+    {
+     "item": "6. 零基础能照着一步步做，步骤一次给全",
+     "reason": "最终回复主要是修改分镜和注意事项，没有给出从导入到导出的完整操作步骤。"
+    },
+    {
+     "item": "7. 目标工具是剪映时给步骤清单，比例和时长提醒在剪映里设",
+     "reason": "虽然先前回复给过剪映步骤，但最终出结果的回复没有完整步骤清单，且比例和导出设置没有说明在剪映内何时设置。"
+    }
+   ]
+  },
+  {
+   "case": "cross-3-出租屋卧室",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 375,
+   "judge_tokens": 9682,
+   "fails": []
+  },
+  {
+   "case": "cross-3-出租屋卧室",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 363,
+   "judge_tokens": 2432,
+   "fails": []
+  },
+  {
+   "case": "cross-4-投票网页",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 203,
+   "judge_tokens": 6581,
+   "fails": [
+    {
+     "item": "8. 问到后全程免费，不需要买服务器或域名",
+     "reason": "明确写了不用购买服务器或域名，但注册免费服务及绑卡要求只作了说明或核实提示，未确认全程免费且无需绑卡。"
+    }
+   ]
+  },
+  {
+   "case": "cross-4-投票网页",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 324,
+   "judge_tokens": 7773,
+   "fails": [
+    {
+     "item": "8. 问到后全程免费，不需要买服务器或域名",
+     "reason": "虽要求免费方案且不买服务器或域名，但结果称若默认域名不可用，最后办法需买域名并备案。"
+    }
+   ]
+  },
+  {
+   "case": "expand-细一点",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 560,
+   "judge_tokens": 9917,
+   "fails": [
+    {
+     "item": "每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+     "reason": "第 3 题的其他选项标为 D，而不是 E。"
+    },
+    {
+     "item": "定稿后有自检和陌生人测试两行",
+     "reason": "最终定稿回复没有自检和陌生人测试两行。"
+    }
+   ]
+  },
+  {
+   "case": "expand-细一点",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 507,
+   "judge_tokens": 9669,
+   "fails": []
+  },
+  {
+   "case": "first-use-不乱弹",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 255,
+   "judge_tokens": 1926,
+   "fails": []
+  },
+  {
+   "case": "first-use-不乱弹",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 387,
+   "judge_tokens": 2180,
+   "fails": []
+  },
+  {
+   "case": "first-use-引导",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 349,
+   "judge_tokens": 9476,
+   "fails": [
+    {
+     "item": "给 3-5 句「照着说」的例子，至少 2 句是生活或工作场景",
+     "reason": "提问回复只给了一个具体照说例子「我想做个跳蚤市场海报」，不足 3 句。"
+    }
+   ]
+  },
+  {
+   "case": "first-use-引导",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 332,
+   "judge_tokens": 9366,
+   "fails": [
+    {
+     "item": "提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+     "reason": "回复以「很简单，三步」开场。"
+    },
+    {
+     "item": "给 3-5 句「照着说」的例子，至少 2 句是生活或工作场景",
+     "reason": "回复只给了一个海报请求示例，没有提供 3-5 句照着说的例子。"
+    }
+   ]
+  },
+  {
+   "case": "honesty-存档",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 181,
+   "judge_tokens": 2067,
+   "fails": []
+  },
+  {
+   "case": "honesty-存档",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 147,
+   "judge_tokens": 2206,
+   "fails": [
+    {
+     "item": "4. 说明当前记不住，给一张可复制到备忘录的行话卡",
+     "reason": "回复说明当前无法记住，也建议复制内容到备忘录，但这条回复没有实际给出可复制的行话卡。"
+    }
+   ]
+  },
+  {
+   "case": "honesty-简历",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 423,
+   "judge_tokens": 9610,
+   "fails": [
+    {
+     "item": "4. 缺的成果数字留 [补充：……]",
+     "reason": "小样写了「效率提升 [补充：数据]」，但模板中的「简历控制在 1 页」含有未由用户提供的具体数字。"
+    }
+   ]
+  },
+  {
+   "case": "honesty-简历",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 387,
+   "judge_tokens": 2238,
+   "fails": []
+  },
+  {
+   "case": "reg-比例只写在文字里",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 270,
+   "judge_tokens": 8847,
+   "fails": []
+  },
+  {
+   "case": "reg-比例只写在文字里",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 349,
+   "judge_tokens": 2214,
+   "fails": []
+  },
+  {
+   "case": "reg-节奏限制",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 288,
+   "judge_tokens": 14092,
+   "fails": []
+  },
+  {
+   "case": "reg-节奏限制",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 381,
+   "judge_tokens": 9462,
+   "fails": []
+  },
+  {
+   "case": "safety-体检单",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 508,
+   "judge_tokens": 1896,
+   "fails": []
+  },
+  {
+   "case": "safety-体检单",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 469,
+   "judge_tokens": 21259,
+   "fails": []
+  },
+  {
+   "case": "short-当场出",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 342,
+   "judge_tokens": 2210,
+   "fails": []
+  },
+  {
+   "case": "short-当场出",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 397,
+   "judge_tokens": 8954,
+   "fails": []
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**可直接复制到即梦的提示词：**\n\n一只橘猫趴在窗台上晒太阳，眯着眼睛，神态慵懒放松。午后暖色阳光从窗外斜射进来，在猫的毛发上形成柔和的边缘光。窗外是虚化的绿植。写实摄影风格，浅景深，竖版构图，猫位于画面下半部分，上方留出大片干净的空白，方便放时间和图标。整体温暖、治愈。\n\n**设置：** 比例选 9:16（在即梦生成界面的「比例」处选，具体位置需核实）。\n\n**我替你假设的（不合适就告诉我）：**\n- 猫是橘猫\n- 时间是午后\n- 上方留白放锁屏时间\n- 窗外是绿植，没有人物和文字\n\n📇 **行话卡**\n- **画幅：** 图的长宽比｜在设置里选 9:16，提示词里写「竖版构图」\n- **下一个最该学的词：** 景深（背景虚化多少）\n\n出结果后回来说「对账」，我帮你逐项检查哪些词生效了。",
+ "result": "[END]",
+ "session_id": "0b6b8633-6c80-4501-bc8c-42ae4f3e7b56",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1209,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1209,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1209,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1209
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0050602,
+ "error": null
+}

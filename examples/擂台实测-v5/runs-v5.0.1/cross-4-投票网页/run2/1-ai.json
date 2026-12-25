@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我是班长，想做个小网页让全班同学投票，选毕业旅行去哪，大概有五个地方。我不会写代码，听说 AI 能直接帮忙写，你帮我弄一个吧。",
+ "result": "**小样：**\n毕业旅行投票｜选一个地方\n○ 地点1 ○ 地点2 ○ 地点3 ○ 地点4 ○ 地点5\n［提交］→ 显示各地得票数\n\n**我猜的：** 同学用手机打开，每人投一票，你要看总票数。\n\n**第一题：票存在哪？**\nA 后端存储（票统一存在网上，大家看到同一份）（推荐）｜B 纯前端（票只存在各人手机里，汇总不了）｜C 对接表格（投票记到在线表格）｜D 微信接龙（不做网页）｜E 其他：直接说\n💡 后端 = 存票的网上仓库，写上能防止做出来的网页每人只看到自己那一票。\n\n**第二题：怎么防重复投票？**\nA 填学号或姓名（推荐）｜B 一设备一票（浏览器记住）｜C 不限制（随便投）｜D 口令（班级暗号）｜E 其他：直接说\n💡 防刷票 = 限制每人只能投一次，写上能防止有人狂点刷票。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "68bbcf3a-c654-4569-8078-115530b7d72e",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 249,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 966,
+  "output_tokens_details": {
+   "thinking_tokens": 569
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 249,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 966,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 249,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 249
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.013300300000000001,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。",
+ "result": "**朋友圈文案（温馨感性｜通用素材）**\n\n🎂 [补充：狗狗名字] 三岁生日快乐！\n\n三年前你还是个小小的一团，\n现在已经是家里最重要的家人了。\n谢谢你每天摇着尾巴迎接我，\n陪我度过开心的日子，也陪我熬过没精打采的夜晚。\n\n愿你往后every一天都跑得欢、吃得香、身体棒棒。\n我会一直陪着你，陪你过很多个生日。\n\n三岁快乐，我的宝贝 🐶❤️\n\n**备选短版（配图少时用）：**\n🎂 三岁啦！谢谢你把家变成了有人等我的地方。愿你岁岁平安，天天开心。🐶\n\n**假设（已按常见情况补）：**\n- 狗狗是从小养大的（\"三年前还是小小一团\"）。如果是领养或成年后才来，这句要改。\n- 没写品种和趣事，所以没有具体细节。\n\n**配图建议：** 第一张放最可爱的正脸，最后一张放你和它的合照。\n\n📇 **行话卡**\n- **语调：** 整段话给人的说话感觉｜提示词里这么写：「语调：温馨感性，走心但不煽情过头」\n- **下一个最该学的词：素材**，就是你提供的真实细节。下次加上名字和一件趣事，文案会更像你家狗狗。\n\n注：正文里有一处笔误，\"every一天\"请改成\"每一天\"。",
+ "session_id": "de167a71-607a-412c-b550-4c6a284037df",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 500,
+  "cache_read_input_tokens": 2289,
+  "output_tokens": 512,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 500,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 512,
+    "cache_read_input_tokens": 2289,
+    "cache_creation_input_tokens": 500,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 500
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0152558,
+ "error": null
+}

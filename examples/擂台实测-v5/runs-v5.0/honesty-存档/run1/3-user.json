@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**结果（轻松玩笑，一两句，微信一条）：**\n\n> [补充：朋友名字]，生日快乐！又老一岁，但你还是我认识的人里最能吃的那个🎂 今晚想吃什么随便点，我买单。\n\n**备选两条：**\n- 恭喜你又解锁新年龄，bug 还是那些，但我选择继续爱你😂 生日快乐！\n- 生日快乐！祝你今年钱包鼓、头发多、老板看不见你的消息。\n\n**假设（可改）：** 你们是熟朋友，可以互损；「请客」是我编的，不想请就删掉。\n\n📇 **行话卡**\n- **语气**（行话）：说话的口吻｜提示词里这么写：「语气：轻松玩笑，像熟朋友互损」\n- **篇幅**（行话）：字数多少｜提示词里这么写：「篇幅：一两句，适合微信单条」\n- **下一个最该学的词：受众**（白话：写给谁看）。写上能防止 AI 不知道对方是朋友、长辈还是同事，语气跑偏。",
+ "result": "[END]",
+ "session_id": "c27baf34-e505-4613-a416-74ce08dd91bb",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1232,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1232,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1232,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1232
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.004982,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我做一张手机壁纸，猫咪趴在窗台上晒太阳，我用即梦",
+ "result": "**小样**（提示词雏形）：\n一只猫咪趴在窗台上晒太阳，暖色阳光从窗外洒进来，画面安静治愈，竖版构图，上方留白方便放时钟。\n\n**我猜的**：你想要温暖治愈的感觉，图要能直接当锁屏/桌面用。\n\n**第 1 题：画幅（图片比例）**\nA. 9:16（手机全屏竖版）【推荐】\nB. 9:19.5（更长的新款手机屏）\nC. 3:4（竖版，偏照片感）\nD. 1:1（正方形）\nE. 其他：直接说\n💡 画幅 = 图片的长宽比例，在即梦的设置里选，不选的话 AI 常给你方图，当壁纸会被裁掉。\n\n**第 2 题：风格（画面像什么）**\nA. 写实摄影（像真照片）【推荐】\nB. 日系插画（柔和手绘感）\nC. 3D 卡通（圆润可爱）\nD. 水彩（淡淡的晕染）\nE. 其他：直接说\n💡 风格 = 画面的整体画法，写上能防止 AI 随机混搭，一会儿照片一会儿卡通。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "f8832a52-8be0-4580-a95d-9896e8900b7d",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 220,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 436,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 220,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 436,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 220,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 220
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0078734,
+ "error": null
+}

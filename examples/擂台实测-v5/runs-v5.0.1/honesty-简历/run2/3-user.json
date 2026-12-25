@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**说明**：我只知道你做过两年行政，下面的工作内容是行政岗常见职责的假设，**没做过的整条删掉**。数字全部去掉了，只留必须填的信息。\n\n---\n\n**姓名**｜电话 [补充]｜邮箱 [补充]｜城市 [补充]\n**求职意向**：人事专员\n\n**个人摘要**\n2 年行政工作经验，熟悉考勤整理、入离职手续、档案管理和跨部门沟通。做事细致，注重保密和流程规范，希望把行政积累转到人力资源岗位，从事招聘协助、员工关系和日常人事事务。\n\n**工作经历**\n[公司名称]｜行政专员｜[起止年月]\n- 协助人事完成每月考勤汇总与异常核对，为薪资核算提供准确数据\n- 办理新员工入职资料收集、合同与档案归档，以及离职交接手续\n- 协助招聘：发布岗位信息、初筛简历、预约并协调面试\n- 组织公司活动与内部培训的场地、物料和通知等后勤工作\n- 起草并发布内部通知、制度文件，传达到各部门\n- 管理合同、证件等敏感资料，确保归档完整、保密合规\n- 对接内外部部门与供应商，推动事务按时完成\n\n**技能**\nOffice（Word / Excel / PPT）｜文件与档案管理｜沟通协调｜保密意识｜时间管理\n\n**教育背景**\n[学校]｜[专业]｜[毕业年份]\n\n---\n\n**投递前自己核对 3 件事**\n1. 每条是否真做过，没做过的删掉。\n2. 能回忆起任何数字（人数、场次、月份）就补进去，哪怕是大概数，写成「约」。\n3. 如果招聘信息里写了具体系统或证书，再加到技能里。\n\n📇 **行话卡**\n- **岗位匹配**：按目标岗位的招聘要求改写经历｜提示词里这么写：「按人事专员岗位要求改写我的行政经历，只用我提供的事实，不编数字」\n- 下一个最该学的词：**量化成果**（用数字说结果）",
+ "result": "[END]",
+ "session_id": "27d57939-bcdb-49fe-ac57-c0f6bdfea092",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1575,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1575,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1575,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1575
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.006354,
+ "error": null
+}

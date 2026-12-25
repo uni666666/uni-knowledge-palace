@@ -1,0 +1,26 @@
+[
+ [
+  "user",
+  "嗯，我朋友在小区门口开了个花店，下周开业，想让我帮她弄张海报，贴门口那种。要好看，高级一点，别太土。店名叫「一隅」，地址是幸福路 18 号。开业那周买花送手写卡片。我也不懂设计，你帮我搞个能直接拿去用的。"
+ ],
+ [
+  "ai",
+  "我参考了：没找到你的旧资料，先按常见情况做。\n要做｜花店「一隅」开业海报，贴小区门口\n必须｜店名、幸福路 18 号、开业周买花送手写卡片｜最好｜高级、不土｜待确认｜开业日期、尺寸、色调\n\n小样：\n一隅\n花开一隅，等你来（我编的）\n[补充：日期] 开业\n开业周 买花送手写卡片\n幸福路 18 号\n\n我猜的：A4 竖版，留白多、字少。我不能直接出图，只能出代码或文案。\n\n**1 风格**\nA 极简留白　B 日系杂志　C 水彩手绘　D 复古　E 其他：直接说\n💡 留白 = 故意空着的地方，写上能防止塞满变土\n\n**2 交付**\nA 可打印的 HTML　B 文案加版式说明（Canva 用）　C 画图 AI 的提示词　E 其他：直接说\n💡 版式 = 排版布局，写上能防止字乱摆\n\n**3 日期尺寸**\nA 日期留空，A4　B 我告诉你　E 其他：直接说\n💡 出血 = 印刷多留的裁边，写上能防止白边\n\n可以说「第一题 A，第二题其他……」或回「1A 2A 3A」，「够了」定稿。"
+ ],
+ [
+  "user",
+  "第一题选B，要那种很多空白、颜色淡淡的感觉。第二题你看着办，能直接打印就行。第三题日期你先留空，尺寸不要A4，我要A3竖版，贴店门玻璃上的。"
+ ],
+ [
+  "ai",
+  "你说的「很多空白、颜色淡淡的」，行话叫「留白＋低饱和」。第二题你说「看着办」，我按 A（可打印 HTML）。\n\n```\n任务：为花店「一隅」做开业海报，贴店门玻璃，可直接打印。输出一份完整 HTML（含 CSS）。\n素材：店名「一隅」；地址 幸福路 18 号；开业日期 [补充：日期]；活动：开业周买花送手写卡片；标语可用「花开一隅，等你来」（可改）。\n必须：以上文字齐全，不加别的信息。\n最好：高级、不土。\n行话要点：日系杂志风版式；大面积留白；低饱和淡雅配色，主色不超过 3 个；A3 竖版 297×420mm，四边留 3mm 出血；字少，层级分明（店名＞活动＞地址）。\n格式：一份完整 HTML，一次给全；缺的按常见情况假设并标出。\n验收：1 尺寸为 A3 竖版且含出血；2 留白明显多于内容；3 颜色淡，不超 3 色。\n```\n\n自检：目标✅ 场景✅ 素材❌（日期待补）行话✅ 验收✅，只查齐不齐，不保证结果。\n陌生人测试：只看提示词我还得猜：①主色偏淡粉、淡绿还是米色 ②标语用不用我编的那句（同窗口只算模拟，最稳是复制到新窗口单独发）。\n学到的行话：留白、低饱和、日系杂志风、出血、版式层级，要存吗？出结果后说「对账」。\n\n建议开新窗口执行；要我在这里直接出，说「直接出」。"
+ ],
+ [
+  "user",
+  "有一处不对：你写的\"不加别的信息\"，可我要海报上写营业时间 10:00-21:00，来的多是附近下班的年轻人。这个得加上。其他的颜色、标语都行，你看着办。\n够了，出结果吧。"
+ ],
+ [
+  "ai",
+  "我参考了：这次对话。\n\n你说得对，「不加别的信息」是我自己加的限制，不是你说的。已改成加入营业时间 10:00–21:00，其他按我的判断做。\n\n把下面保存成 `yiyu-poster.html`，用浏览器打开，把「日期」那处替换成真实日期。\n\n```html\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>一隅 开业海报 A3</title>\n<style>\n  /* A3 竖版 297×420mm，四边各 3mm 出血 → 303×426mm */\n  @page { size: 303mm 426mm; margin: 0; }\n  * { margin: 0; padding: 0; box-sizing: border-box; }\n  html, body { width: 303mm; height: 426mm; }\n  body {\n    background: #F5F1EA; color: #4B524A;\n    font-family: \"Source Han Serif SC\",\"Noto Serif SC\",\"Songti SC\",\"STSong\",\"SimSun\",serif;\n    -webkit-print-color-adjust: exact; print-color-adjust: exact;\n  }\n  .poster { position: relative; width: 303mm; height: 426mm; overflow: hidden; background: #F5F1EA; }\n\n  /* 配色只用 3 个：米白底 #F5F1EA / 灰绿墨 #4B524A / 淡粉 #D9B9B1 */\n  .bloom { position: absolute; right: -30mm; top: 40mm; width: 150mm; height: 150mm;\n           border-radius: 50%; background: #D9B9B1; opacity: .5; }\n  .stem  { position: absolute; left: 258mm; top: 190mm; width: .4mm; height: 90mm;\n           background: #4B524A; opacity: .35; }\n\n  .name   { position: absolute; left: 60mm; top: 95mm; writing-mode: vertical-rl;\n            font-size: 62mm; line-height: 1; letter-spacing: 14mm; font-weight: 400; }\n  .slogan { position: absolute; left: 138mm; top: 100mm; writing-mode: vertical-rl;\n            font-size: 7mm; letter-spacing: 3mm; opacity: .8; }\n\n  .info { position: absolute; left: 48mm; right: 48mm; bottom: 48mm; }\n  .date  { font-size: 9mm; letter-spacing: 2mm; margin-bottom: 6mm; }\n  .promo { font-size: 13mm; letter-spacing: 1.5mm; margin-bottom: 14mm; }\n  .rule  { width: 20mm; height: .4mm; background: #4B524A; margin-bottom: 8mm; }\n  .addr  { font-size: 7mm; letter-spacing: 1.5mm; line-height: 1.8; opacity: .85; }\n</style>\n</head>\n<body>\n  <div class=\"poster\">\n    <div class=\"bloom\"></div>\n    <div class=\"stem\"></div>\n\n    <div class=\"name\">一隅</div>\n    <div class=\"slogan\">花开一隅，等你来</div>\n\n    <div class=\"info\">\n      <div class=\"date\">开业　<span>[补充：日期]</span></div>\n      <div class=\"promo\">开业周 · 买花送手写卡片</div>\n      <div class=\"rule\"></div>\n      <div class=\"addr\">幸福路 18 号<br>营业时间 10:00–21:00</div>\n    </div>\n  </div>\n</body>\n</html>\n```\n\n| 项目 | 说明 |\n|---|---|\n| 我替你定的 | 标语「花开一隅，等你来」、淡粉＋米白＋灰绿配色、竖排店名，都可改 |\n| 打印设置 | 浏览器 Ctrl+P，纸张选 A3，边距选「无」，勾选「背景图形」，缩放 100% |\n| 出血 | 页面比 A3 每边多 3mm，让打印店按 A3 裁切即可 |\n| 贴玻璃 | 颜色淡，白天逆光时字可能偏弱，打印前最好小样试贴（需核实） |\n\n结果出来后说「对账」，我帮你逐项检查，并把这次学到的行话存起来。"
+ ]
+]

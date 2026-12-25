@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n用法就一步：直接用大白话说你想做什么，乱一点、有错别字都行，语音也行。\n\n我会先问你 1-2 道选择题（选项在同一行），你回「第一题 A」这样就行，不想答了就说「够了」，我马上出结果。\n\n再给你几个「照着说」的例子：\n1. 「我想做个生日邀请，给朋友的，要轻松一点。」\n2. 「帮我写个简历里的自我介绍，我是做销售的。」\n3. 「我想用剪映剪个 30 秒的探店视频。」\n4. 「我想让 AI 画一张小猫在咖啡店的图，要像插画。」\n5. 「这是我写的提示词，帮我升级一下。」（后面贴上你的提示词）\n\n结果出来后，结尾会有一张「📇 行话卡」，只放这次最关键的一个词，你可以复制到备忘录，慢慢积累。\n\n另外几个口令，需要时再说：\n- 「细一点」：我问得更全，适合比较重要的事。\n- 「省着点」：我只问 1 题，提示词压短。\n- 「速通 XX」：比如「速通 摄影」，我给你入门到内行的词表。\n- 「对账」：你把 AI 做出来的结果贴给我，我帮你逐条检查。\n- 「帮我规划」：事情比较大时，我帮你拆成几块。\n\n现在你可以直接说想做什么。",
+ "result": "我想做个生日邀请，给朋友的，要轻松一点。",
+ "session_id": "cdf847b8-d619-4f1f-9a72-d99c8617d443",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1330,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 25,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1330,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 25,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1330,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1330
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0058355,
+ "error": null
+}

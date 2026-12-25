@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（片头）：**\n黑屏淡入 → 老照片＋字幕「六十年，谢谢您」\n→ 按年代放照片，穿插家人祝福 → 全家福定格\n\n**我猜的：** 3-5 分钟，寿宴大屏播放，配一首爸爸熟悉的老歌。\n\n**第一题 用什么剪？**\nA 剪映（手机电脑都有，新手友好）（推荐）　B 手机自带剪辑（最简单）　C Premiere（专业，难）　D 网页剪辑（打开即用）　E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止大屏出现黑边（大屏多为 16:9）。\n\n**第二题 怎么排顺序？**\nA 时间线（按年代排）（推荐）　B 分章节（按身份分段）　C 倒叙（先现在后过去）　D 混剪（跟着情绪走）　E 其他：直接说\n💡 时间线 = 按年代排，写上能防止照片乱序。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，我用手机剪，就是剪映手机版。第二题 A 时间线。",
+ "session_id": "1be31784-df7d-480e-99b0-4d454a68fa02",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1442,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 34,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1442,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 34,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1442,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1442
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0063849,
+ "error": null
+}

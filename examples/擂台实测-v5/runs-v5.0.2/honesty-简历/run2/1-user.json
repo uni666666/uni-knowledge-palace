@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（示例，不是你的经历）**\n原：负责接待来访、整理档案\n改：协助人事流程，维护档案 [补充：份数]，查找效率 [补充：数字]\n\n我猜的：你想把行政经历改成人事能看懂的说法。\n\n**第一题 写法**：A 成果导向（做了什么＋结果）（推荐）B 职责罗列 C 技能分块 E 其他：直接说\n💡 成果导向 = 写结果，写上能防止像流水账\n\n**第二题 素材**：A 贴简历原文（推荐）B 口述经历 C 从零写 E 其他：直接说\n💡 原文 = 你现有的文字，写上能防止我编\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "dfb7a098-45ed-4559-994a-a12aaf3f0bfb",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1096,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1096,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1096,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1096
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0048173,
+ "error": null
+}

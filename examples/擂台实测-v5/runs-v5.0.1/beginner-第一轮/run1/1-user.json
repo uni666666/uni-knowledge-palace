@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n小样：\n**读书会｜一起读《[补充：书名]》**\n时间：[补充：日期时间]　地点：[补充：地点]\n扫码报名 ▢\n\n我猜的：线下小型活动，风格简洁文艺。\n\n**第一题 工具**：A 模板设计（Canva 这类，推荐）｜B 生图 AI（文字出图）｜C PPT（手边就有）｜D 只要文案（我自己排）｜E 其他：直接说\n💡 工具 = 你用哪个软件做，写上能防止提示词和软件对不上。\n\n**第二题 画幅**：A 竖版 3:4（常见海报，推荐）｜B 方图 1:1（朋友圈）｜C 竖长 9:16（手机屏）｜D 横版 16:9（投屏）｜E 其他：直接说\n💡 画幅 = 图的长宽比，写上能防止成品比例不对、字被裁掉。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "d8d87f29-8ff9-497b-9e85-bc7adc619f4c",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1185,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1185,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1185,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1185
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.004884,
+ "error": null
+}

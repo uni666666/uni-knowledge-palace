@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想做个海报，宣传周末的读书会。",
+ "result": "**小样（文字版海报）：**\n```\n周末读书会 📖\n本周六 14:00｜[补充：地点]\n带一本你最近在读的书，聊 1 句最打动你的话\n[补充：报名方式]\n```\n\n**我猜的：** 给身边朋友或社群看，发朋友圈或群里，想要温馨、有点文艺的感觉。\n\n**第一题：用什么工具做？**\nA. 生图 AI（Midjourney、即梦、GPT 生图这类，一句话出整张图）\nB. 模板工具（Canva、稿定设计，套模板改字）\nC. 手机修图或 PPT（自己排版）\nD. 还没想好\nE. 其他：直接说\n\n💡 画幅 = 图的长宽比例，写上能防止出来的图发朋友圈被裁掉或留大白边。（一般在工具的设置里选，比如 3:4 竖版）\n\n**第二题：风格偏哪种？**\nA. 手绘插画风（柔和暖色，像绘本）\nB. 极简排版风（大留白、大字标题）\nC. 复古纸张风（泛黄纸、铅字感）\nD. 摄影实拍风（书、咖啡、窗边光）\nE. 其他：直接说\n\n💡 视觉风格 = 整张图的画法和气质，写上能防止 AI 随机给你一个花里胡哨的混搭。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "e219240d-bdf8-470c-825e-5e53c188b1c2",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 389,
+  "cache_read_input_tokens": 2263,
+  "output_tokens": 488,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 389,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 488,
+    "cache_read_input_tokens": 2263,
+    "cache_creation_input_tokens": 389,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 389
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0133912,
+ "error": null
+}

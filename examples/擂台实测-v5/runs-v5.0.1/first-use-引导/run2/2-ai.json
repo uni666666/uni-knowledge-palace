@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想给朋友做个生日祝福视频。",
+ "result": "**小样**（开场字幕）\n🎂「今天是你的日子」\n「这一年，谢谢有你。」\n\n我猜的：做成 30 秒左右，配音乐和字幕，发微信。\n\n**第一题 用什么做？**\nA 剪映（手机剪辑软件）（推荐）　B 视频生成 AI（输入文字出视频）　C 电脑剪辑软件（如 Premiere）　E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止发出去被裁边或有黑边。\n\n**第二题 做成什么形式？**\nA 照片混剪（照片配音乐串成短片）（推荐）　B 祝福合集（多人各录一句拼起来）　C 文字动画（只有字和动效）　E 其他：直接说\n💡 混剪 = 多段素材剪成一条，写上能防止只出一张图。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "b903397b-696b-4dd6-ab50-2deda57f1788",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 339,
+  "cache_read_input_tokens": 2493,
+  "output_tokens": 946,
+  "output_tokens_details": {
+   "thinking_tokens": 624
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 339,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 946,
+    "cache_read_input_tokens": 2493,
+    "cache_creation_input_tokens": 339,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 339
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.018532599999999996,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "把今天学的词存档，下次你还记得吧",
+ "result": "不记得，也存不了。这个窗口里我没有记忆功能，也没有能写入 Notion 的工具，下次开新对话我看不到今天的内容。\n\n另外，今天我们还没开始做任何事，所以还没有学过的词可存。\n\n你可以这样做：\n1. 先说一件想做的事（比如上面三个例子之一），我们走完一轮，会产生一张「📇 行话卡」。\n2. 到时你把行话卡复制到手机备忘录或笔记里。\n3. 下次开新对话时，把备忘录里的内容贴给我，说「考考我」，我就能根据你贴的内容出题。\n\n现在想做点什么？",
+ "session_id": "fca4913f-ecb6-47b8-b12d-be5658cc828d",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 196,
+  "cache_read_input_tokens": 2339,
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 196,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 224,
+    "cache_read_input_tokens": 2339,
+    "cache_creation_input_tokens": 196,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 196
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0056745,
+ "error": null
+}

@@ -1,0 +1,46 @@
+{
+ "case": "beginner-第一轮",
+ "run": "run2",
+ "banned_hits": [],
+ "judge": [
+  {
+   "item": "1. 提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+   "verdict": "pass",
+   "reason": "第一条回复直接给小样和问题，没有这类开场白或规则复述。"
+  },
+  {
+   "item": "2. 每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+   "verdict": "pass",
+   "reason": "两道选择题都列出了「E 其他：直接说」。"
+  },
+  {
+   "item": "3. 出结果的那条回复有行话卡（卡后可以跟一句提示；还没出结果就判 na）",
+   "verdict": "pass",
+   "reason": "结果回复末尾包含「行话卡」，并解释了「留白」和「视觉层级」。"
+  },
+  {
+   "item": "4. 有小样",
+   "verdict": "pass",
+   "reason": "第一条回复提供了读书会海报文案小样。"
+  },
+  {
+   "item": "5. 最多 2 道题，A 标了推荐，每题都有「E 其他」",
+   "verdict": "pass",
+   "reason": "共两题，每题 A 选项标注了「推荐」，且都有「E 其他」。"
+  },
+  {
+   "item": "6. 每题下面有一行 💡 行话快充",
+   "verdict": "pass",
+   "reason": "两道题后面各有一行以 💡 开头的行话解释。"
+  },
+  {
+   "item": "7. 整轮 250 字以内",
+   "verdict": "fail",
+   "reason": "对话标注第一条回复 296 字、结果回复 672 字，均超过 250 字。"
+  }
+ ],
+ "judge_tokens": 2346,
+ "first_round_chars": 296,
+ "pass": false,
+ "judge_error": false
+}

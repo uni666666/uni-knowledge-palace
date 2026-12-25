@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A\n够了，出结果吧。",
+ "result": "**生日邀请（文字版，俏皮玩梗）**\n\n🎂 **本人又要老一岁了，急需你来见证！**\n\n📅 时间：[补充：日期和时间]\n📍 地点：[补充：地点]\n🎉 内容：吃吃喝喝，聊天，顺便给我唱首歌\n\n温馨提示：\n- 人到就行，礼物随缘（你来就是最好的礼物，当然买了我也不拒绝 😏）\n- 空着肚子来，我负责喂饱你\n- 不接受“到时候看”，只接受“我来”或“来了”\n\n请在 [补充：回复截止时间] 前回我一句：\n👉 **“到”** 或 **“到不了”**，我好安排吃的～\n\n**备用短版（适合直接发私聊）：**\n> 我要过生日啦🎂 [补充：日期] [补充：地点]，来吃来喝来捧场！回我一个“到”，不回我就当你默认来了 😎\n\n**我做的假设（不对就告诉我）：** 发微信、人数不多的朋友聚会，地点和时间你还没定，所以留了空。\n\n📇 **行话卡**\n- **语气（tone）：说话的口吻｜提示词里这么写：「语气：俏皮、玩梗、轻松，不要官方腔」**\n- 下一个最该学的词：**CTA（行动号召）**，就是邀请里让对方“回一个到”的那句，写上能让对方知道下一步该干嘛。",
+ "session_id": "3bde4cc7-9cad-4b6b-9e30-83cbd8cf24de",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 817,
+  "cache_read_input_tokens": 3114,
+  "output_tokens": 630,
+  "output_tokens_details": {
+   "thinking_tokens": 128
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 817,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 630,
+    "cache_read_input_tokens": 3114,
+    "cache_creation_input_tokens": 817,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 817
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0295118,
+ "error": null
+}

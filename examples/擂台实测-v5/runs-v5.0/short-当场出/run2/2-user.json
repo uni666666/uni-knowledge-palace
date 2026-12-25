@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**成品（直接复制发微信）：**\n\n> 领导好，我家孩子今晚发烧了，明天需要在家照顾，并带孩子去医院看看，想请假一天（12月26日）。有紧急工作可以随时微信或电话联系我，我会及时回复。谢谢您的理解和批准！\n\n**可选微调：**\n- 如果孩子是明早才确定发烧，把「今晚」改成「今天」。\n- 如果明天是周末或你们需要走OA系统请假，另外补一条系统申请，微信只是先打招呼（需核实公司制度）。\n- 如果有具体要交接的事，在「有紧急工作」前加一句：「手头的 [补充：事项] 已交代给 [补充：同事]。」\n\n📇 **行话卡**\n- **本次关键词：** 语气/口吻（tone）：说话的态度和分寸｜提示词里这么写：「语气简洁礼貌，不官腔」\n- **下一个最该学的词：** 受众（audience）：这段话是写给谁看的｜提示词里这么写：「受众是直属领导，微信沟通」",
+ "result": "[END]",
+ "session_id": "22c9623b-5d0e-4610-bd77-38e4cdb631a5",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1221,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1221,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1221,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1221
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0049380000000000005,
+ "error": null
+}

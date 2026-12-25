@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样**（提示词草稿）：\n橘猫趴在窗台上晒太阳，午后暖光，窗外绿植虚化，竖屏手机壁纸，上方留白。\n\n**我猜的**：橘猫、午后、温暖治愈。\n\n**第 1 题 风格**：A 写实摄影（像真照片）（推荐）｜B 日系插画（像手绘）｜C 水彩（淡淡颜料感）｜D 3D 卡通（像动画电影）｜E 其他：直接说\n💡 风格 = 整张图的画法，写上能防止 AI 一会儿真照片、一会儿卡通。\n\n**第 2 题 画幅**：A 9:16（手机全屏）（推荐）｜B 3:4（稍宽，像相册照片）｜C 1:1（正方形）｜D 16:9（横屏，电脑用）｜E 其他：直接说\n💡 画幅 = 图的长宽比例，要在即梦的生成设置里选（具体位置需核实），写上能防止出来方图，还得裁掉。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "fd9069ef-11ec-4045-8ecb-8fcf71331dd8",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1213,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1213,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1213,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1213
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0052393000000000006,
+ "error": null
+}

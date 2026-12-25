@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "1 选 A，2 选 B，3 选 A。\n够了，出结果吧。",
+ "result": "三题全对 ✅\n\n**批改**\n1. A 极简风、留白多 ✅ 干净、不花就用它。\n2. B 浅景深、背景虚化 ✅ 脸清楚、背景糊，靠的就是它。\n3. A ✅ 画幅是图的长宽比例。在工具设置里选最稳，只写在提示词里，AI 可能随便定一个。\n\n**得分**：3/3。今天的 4 个词（极简风、语气轻松幽默、浅景深、画幅）里，前三个你已经会用了。画幅刚接触，建议再记一遍。\n\n📇 **行话卡**\n- 画幅：图的长宽比例｜提示词里这么写「16:9」或「竖版 9:16」，同时在工具界面里选（Midjourney 写成 --ar 16:9，其他工具的位置需核实）\n- 下一个最该学的词：构图（东西在画面里怎么摆，比如「居中构图」「三分法」）\n\n想做什么东西，直接说就行。",
+ "session_id": "10208ddc-83c8-4872-a755-670cf1f70f99",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 377,
+  "cache_read_input_tokens": 2911,
+  "output_tokens": 343,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 377,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 343,
+    "cache_read_input_tokens": 2911,
+    "cache_creation_input_tokens": 377,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 377
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0188795,
+ "error": null
+}

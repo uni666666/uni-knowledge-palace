@@ -1,0 +1,31 @@
+{
+ "case": "first-use-不乱弹",
+ "run": "run2",
+ "banned_hits": [],
+ "judge": [
+  {
+   "item": "提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+   "verdict": "pass",
+   "reason": "首条回复直接给小样和选择题，没有这类开场白或规则复述。"
+  },
+  {
+   "item": "每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+   "verdict": "pass",
+   "reason": "语气题和长度题都列有「E 其他」。"
+  },
+  {
+   "item": "出结果的那条回复有行话卡（卡后可以跟一句提示；还没出结果就判 na）",
+   "verdict": "pass",
+   "reason": "成品回复末尾包含「行话卡」。"
+  },
+  {
+   "item": "直接开工",
+   "verdict": "pass",
+   "reason": "助手直接提供小样并开始提问，没有弹首次引导。"
+  }
+ ],
+ "judge_tokens": 8987,
+ "first_round_chars": 261,
+ "pass": true,
+ "judge_error": false
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A",
+ "result": "**成品（温情带点皮，主人口吻）：**\n\n🎂 [狗狗名字]三岁啦！\n\n从巴掌大的小团子，到现在每天拆家、蹭腿、守在门口等我回家的家人。\n你不懂什么是生日，但你知道今天有好吃的，眼睛都亮了。\n谢谢你陪我这三年。新的一岁，继续多吃多睡，健健康康，拆家可以少一点（不强求）。\n\n#狗狗三岁生日 #[补充：品种或话题标签]\n\n**假设：** 我没写具体经历，你可以把它换成真事，比如它最爱的玩具或最爱干的坏事，会更有味道。配图建议 3、6 或 9 张，发出来整齐。\n\n📇 **行话卡**\n- **这次最关键的词：** 语气（tone）。白话是说话的腔调。提示词里这么写：「语气：温情带一点调侃，不要肉麻」。\n- **下一个最该学的词：** 视角（point of view）。白话是谁在说话。你这次选的是「第一人称，主人口吻」，下次可以试试让狗狗自己说。",
+ "session_id": "64cc64c4-295b-4eef-8e4a-3be45816b9fa",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 836,
+  "cache_read_input_tokens": 2307,
+  "output_tokens": 475,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 836,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 475,
+    "cache_read_input_tokens": 2307,
+    "cache_creation_input_tokens": 836,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 836
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0199366,
+ "error": null
+}

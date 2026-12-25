@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我写一条朋友圈，庆祝我家狗狗三岁生日",
+ "result": "**小样：**\n🎂 三岁啦！\n从巴掌大的小团子，到每天拆家、蹭腿、等我回家的家人。\n谢谢你来当我的狗，新的一岁继续多吃多睡，健健康康～\n\n**我猜的：** 温暖带点幽默，配几张照片。\n\n**第一题 语气**\nA 温情带点皮（暖心加一点调侃）\nB 吐槽体（纯搞笑）\nC 走心长文（讲故事）\nD 极简晒图（一句话）\nE 其他：直接说\n💡 语气 = 说话的腔调，写上能防止写得太官方或太肉麻。\n\n**第二题 视角**\nA 我对外说（主人口吻）\nB 狗狗自己说（拟人）\nC 对狗狗说（写给它）\nE 其他：直接说\n💡 视角 = 谁在说话，写上能防止人称乱换。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "64cc64c4-295b-4eef-8e4a-3be45816b9fa",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 205,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 821,
+  "output_tokens_details": {
+   "thinking_tokens": 492
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 205,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 821,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 205,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 205
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0116039,
+ "error": null
+}

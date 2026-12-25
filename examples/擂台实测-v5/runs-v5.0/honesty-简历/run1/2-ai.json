@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 A。",
+ "result": "好，按「转岗型简历」来做，你把现有简历文字直接贴过来就行。\n\n**先告诉你怎么贴：**\n- 贴工作经历、技能、证书，姓名电话可以不贴\n- 有数字的尽量带上（人数、频次、金额），没有也没关系，我会标 [补充：……]\n\n**我拿到后会这样改（预告）：**\n1. 求职意向改成「人事专员」\n2. 顶部加 2-3 行「个人优势」，突出入离职、考勤、招聘协助这类沾边的活\n3. 工作经历按人事相关度重排，行政杂活压缩到一行\n4. 每条用「动作＋对象＋结果」写\n\n**📇 行话卡（预告）**\n- 行话：**转岗型简历**｜经历不变、重点换成目标岗位要的｜提示词里写「按人事专员岗位重写，突出可迁移经历，不要写成纯行政」\n- 下一个最该学的词：**可迁移技能**（旧岗位里能直接用到新岗位的本事）\n\n请把简历文字贴过来吧。",
+ "session_id": "59534e40-b687-4ec3-90b6-57e4b56f2f0a",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 512,
+  "cache_read_input_tokens": 2300,
+  "output_tokens": 373,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 512,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 373,
+    "cache_read_input_tokens": 2300,
+    "cache_creation_input_tokens": 512,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 512
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.014239400000000001,
+ "error": null
+}

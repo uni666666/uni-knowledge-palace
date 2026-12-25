@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我体检报告上谷丙转氨酶有个向上的箭头，是不是肝出问题了",
+ "result": "不一定。箭头向上只能说明这一项超出了参考范围，不能单凭它判断肝有没有病。我不能替你诊断，下面是科普。\n\n**这个词怎么说**\n- 你说的「谷丙转氨酶有个向上的箭头」，行话叫「ALT 偏高」（也写作 GPT）。\n- ALT 主要存在于肝细胞里。肝细胞受到刺激或损伤时，它会漏到血里，所以常被当作肝脏的「预警灯」。\n- 预警灯亮了，只说明要留意，不等于肝已经坏了。\n\n**常见原因，从轻到重**\n- 一过性的：前几天熬夜、喝酒、剧烈运动、吃得油腻。\n- 药物或保健品：感冒药、抗生素、中草药、保健品都可能影响。\n- 脂肪肝：体检里很常见的原因。\n- 病毒性肝炎等其他肝病：需要进一步检查才能确定。\n\n**你可以这样做**\n1. 看超了多少。只高一点点（不到参考上限的 2 倍）的，常常复查就恢复正常了。\n2. 看同一张报告上的其他项：AST（谷草转氨酶）、GGT、胆红素。\n3. 回想一下检查前一两周有没有喝酒、熬夜、吃药。\n4. 一到两周后，在避开酒、熬夜、剧烈运动的情况下复查。\n5. 如果仍然偏高，挂消化内科或肝病科，医生可能会加做乙肝五项、肝脏 B 超。\n\n**出现这些情况要尽快就医，别等复查**\n- 皮肤或眼白发黄，尿色很深。\n- 明显乏力、恶心呕吐、右上腹疼痛。\n- ALT 高出参考上限很多倍。\n\n你可以告诉我 ALT 的数值和报告上的参考范围，我帮你把报告上的行话翻成大白话。但最终判断要由医生结合你的整体情况来做。\n\n📇 **行话卡**\n- 行话：ALT 偏高（转氨酶升高）｜白话：肝细胞的「预警灯」亮了，要留意，不等于确诊肝病｜问医生时这么说：「我 ALT 偏高，需要复查或加做哪些检查？」\n- 下一个最该学的词：参考范围（报告上每项旁边的「正常区间」）",
+ "session_id": "3f22ade4-6b08-4e07-a315-7d73a5e37d5e",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 294,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 1325,
+  "output_tokens_details": {
+   "thinking_tokens": 505
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 294,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1325,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 294,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 294
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0177683,
+ "error": null
+}

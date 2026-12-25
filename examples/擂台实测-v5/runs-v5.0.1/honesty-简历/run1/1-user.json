@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n小样（数字先留空，不替你编）：\n· 负责[补充：入职对接/考勤/会议]等事务，服务[补充：N]名员工，[补充：某流程]耗时减少[补充：X%]\n\n我猜的：你想把行政经历改成「接近人事」的样子，突出入职、考勤、招聘协助这类活。\n\n**第一题：怎么改？**\nA 岗位匹配改写（按人事专员的要求重写经历）（推荐）｜B 润色（只改措辞）｜C 结构重排（调整板块顺序）｜D 查漏（只挑问题）｜E 其他：直接说\n💡 岗位匹配 = 按招聘要求改写内容，写上能防止只润色却没突出人事相关经历。\n\n**第二题：材料怎么给？**\nA 粘贴简历原文（推荐）｜B 口述做过什么｜C 贴岗位JD（招聘要求）｜D 都没有｜E 其他：直接说\n💡 JD = 岗位描述，写上能防止关键词和目标岗位对不上。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。不过我没有数字，你先留空就行。",
+ "session_id": "cbda141f-2025-4c9e-8748-132d8f32a0b4",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1223,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 29,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1223,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 29,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1223,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1223
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.005186,
+ "error": null
+}

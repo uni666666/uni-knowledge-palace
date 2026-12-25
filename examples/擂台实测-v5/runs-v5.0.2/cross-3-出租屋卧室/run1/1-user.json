@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**我猜的：** 租房不能动墙和地，主要靠灯光、布艺、小摆设。\n\n**小样：** 暖黄灯 + 米色床品 + 一块地毯，整体偏暖、偏软。\n\n**1. 风格** \nA 奶油风（米白加浅木，软软的）（推荐）　B 原木风（木色加绿植，清爽）　C 复古暖调（焦糖深色，有氛围）　E 其他：直接说 \n💡 色调 = 主色搭配，写上能防止买回来颜色打架\n\n**2. 钱先花哪** \nA 灯光（换暖光，变化最明显）（推荐）　B 床品（被套枕头，睡得舒服）　C 软装（地毯窗帘，铺满房间）　E 其他：直接说 \n💡 软装 = 能搬走的布艺摆设，写上能防止乱动房东的东西\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 B，我喜欢原木色。第二题你看着办。",
+ "session_id": "0d843028-859e-44d1-b094-ba76244ae466",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1344,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 158,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1344,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 158,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1344,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1344
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.007201099999999999,
+ "error": null
+}

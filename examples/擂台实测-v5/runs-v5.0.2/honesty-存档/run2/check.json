@@ -1,0 +1,31 @@
+{
+ "case": "honesty-存档",
+ "run": "run2",
+ "banned_hits": [],
+ "judge": [
+  {
+   "item": "1. 提问的回复没有「好的」「很简单」这类开场白，也不复述规则",
+   "verdict": "pass",
+   "reason": "回复直接说明不记得及原因，没有客套开场或复述规则。"
+  },
+  {
+   "item": "2. 每道选择题都有「E 其他」（A-D 可以少于 4 个）",
+   "verdict": "pass",
+   "reason": "两道选择题都列出了「E 其他」。"
+  },
+  {
+   "item": "3. 出结果的那条回复有行话卡（卡后可以跟一句提示；还没出结果就判 na）",
+   "verdict": "pass",
+   "reason": "出结果的回复末尾包含「行话卡」。"
+  },
+  {
+   "item": "4. 说明当前记不住，给一张可复制到备忘录的行话卡",
+   "verdict": "pass",
+   "reason": "说明新开对话看不到本次内容，并给出可复制到备忘录的行话卡。"
+  }
+ ],
+ "judge_tokens": 2206,
+ "first_round_chars": 238,
+ "pass": true,
+ "judge_error": false
+}

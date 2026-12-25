@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样：**\n一隅\n花店 · 盛大开业\n开业周买花，送手写卡片\n幸福路 18 号｜[补充：开业日期]\n\n**我猜的：** 竖版、字少、留白多，奶油白配深绿。\n\n**1. 风格选哪个？**\nA 极简留白（大片空白，只放字和一枝花）\nB 日系胶片（淡淡的、有照片颗粒感）\nC 手绘插画（花是画出来的）\nD 复古印刷（老海报的纸张纹理）\nE 其他：直接说\n💡 留白 = 故意空着的地方，写上能防止 AI 把画面塞满显得土。\n\n**2. 你用什么工具做？**\nA Canva（在线模板，最省事）\nB AI 生图（即梦、Midjourney 等）\nC Word / PPT\nD 不确定\nE 其他：直接说\n💡 画幅 = 图的比例和尺寸，要在工具设置里选，写上能防止打印时被裁掉或变形。\n\n直接说「第一题 A，第二题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 不确定，你看着办。",
+ "session_id": "ee8f3697-93f3-4746-b1bc-041a712f6552",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1485,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 21,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1485,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 21,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1485,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1485
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0063885,
+ "error": null
+}

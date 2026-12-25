@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我改下简历，我做过两年行政，想投人事专员",
+ "result": "**小样（示例，不是你的经历）**\n原：负责接待来访、整理档案\n改：协助人事流程，维护档案 [补充：份数]，查找效率 [补充：数字]\n\n我猜的：你想把行政经历改成人事能看懂的说法。\n\n**第一题 写法**：A 成果导向（做了什么＋结果）（推荐）B 职责罗列 C 技能分块 E 其他：直接说\n💡 成果导向 = 写结果，写上能防止像流水账\n\n**第二题 素材**：A 贴简历原文（推荐）B 口述经历 C 从零写 E 其他：直接说\n💡 原文 = 你现有的文字，写上能防止我编\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "5e2f142f-7176-4b6d-8a3a-7c3de6c245c9",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 200,
+  "cache_read_input_tokens": 2339,
+  "output_tokens": 1034,
+  "output_tokens_details": {
+   "thinking_tokens": 776
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 200,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1034,
+    "cache_read_input_tokens": 2339,
+    "cache_creation_input_tokens": 200,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 200
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.01387,
+ "error": null
+}

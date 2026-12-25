@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n我替你挑了「杭州两天一夜周末行程」。\n\n小样：\n- 第1天：西湖断桥、白堤，下午灵隐寺，晚上河坊街\n- 第2天：上午龙井村喝茶，下午返程\n\n我猜的：你从外地坐高铁去，不想赶景点。\n\n**第一题 节奏**\nA 慢游（每天 2-3 个点）（推荐）｜B 打卡（每天 5 个点以上）｜C 躺平（每天 1 个点）｜E 其他：直接说\n💡 节奏 = 一天排几个点，写上能防止塞太满\n\n**第二题 预算**\nA 经济档（人均 800 内）（推荐）｜B 舒适档（人均 800-1500）｜C 不限（不卡价格）｜E 其他：直接说\n💡 预算档 = 花钱上限，写上能防止推荐太贵的\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "4f6a9479-2dd0-44ef-92a3-080fe8995ff4",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1182,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1182,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1182,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1182
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0048720000000000005,
+ "error": null
+}

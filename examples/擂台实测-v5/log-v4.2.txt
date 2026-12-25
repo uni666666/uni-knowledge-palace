@@ -1,0 +1,8 @@
+done runs-v4.2\cross-1-花店海报\run1
+done runs-v4.2\cross-1-花店海报\run2
+done runs-v4.2\cross-2-寿宴短片\run1
+done runs-v4.2\cross-2-寿宴短片\run2
+done runs-v4.2\cross-3-出租屋卧室\run1
+done runs-v4.2\cross-3-出租屋卧室\run2
+done runs-v4.2\cross-4-投票网页\run1
+done runs-v4.2\cross-4-投票网页\run2

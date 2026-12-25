@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我写个请假条，明天孩子发烧要请一天，发给领导微信",
+ "result": "小样（短，直接给全）：\n\n> 领导好，孩子今晚发烧了，明天我需要在家照顾，想请假一天。紧急的工作我会手机保持联系，其他事回来第一时间补上。麻烦您批准，谢谢！\n\n我猜的：发给直属领导，只请明天一天，语气客气但不卑微。\n\n**第一题 语气？**\nA 正式简洁（推荐）｜B 亲切口语（像熟人聊天）｜C 带交接（写明谁帮我顶班）｜D 只通知（不等批准）｜E 其他：直接说\n💡 语气 = 说话的正式程度，写上能防止 AI 写成公文腔或太随意。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "d421401c-0c74-4a4f-8b27-aed67ddb95c0",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 190,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 665,
+  "output_tokens_details": {
+   "thinking_tokens": 405
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 190,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 665,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 190,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 190
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0098578,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "这个怎么用？",
+ "result": "用法就三步：\n\n1. **直接说大白话**：想做什么、给谁看、大概什么感觉，口语、错别字都没关系。\n2. **回我选择题**：我会问 1-2 道选择题，你回「第一题 A」「第二题 B」就行；想补充就选 E 然后直接说。说「够了」我就直接出结果。\n3. **拿结果**：短的我当场做完；长的或要去别的工具做的，我给你提示词，你复制过去用。最后我会给一张「行话卡」，教你这次最关键的一个词，可以复制到备忘录。\n\n照着说的例子：\n1. 「我想给我妈做个生日祝福视频，温馨一点，一分钟左右。」\n2. 「帮我写一段自我介绍，面试用的，别太官方。」\n3. 「我想用 AI 画一张海边日落的壁纸，手机用的。」\n4. 「帮我把这周要做的事排个顺序，我老是拖。」\n5. 「给我写个租房群里的求合租帖子，语气随和一点。」\n\n还有几个可选的口令，需要时再说就行：\n- **细一点**：我问得更全，出结果前多查一遍。\n- **省着点**：只问 1 题，提示词更短。\n- **对账**：你把结果贴回来，我帮你看哪些要求落实了。\n- **速通 XX**：比如「速通摄影」，我按入门、进阶、内行教你几个词。\n- **升级**：你贴一段自己写的提示词，我帮你改得更短更准。\n\n现在说说你想做什么吧。",
+ "session_id": "d39962a9-eeea-41aa-b37b-6a994c46d252",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 162,
+  "cache_read_input_tokens": 2339,
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 162,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 533,
+    "cache_read_input_tokens": 2339,
+    "cache_creation_input_tokens": 162,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 162
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.008412000000000001,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "下个月我爸六十大寿，我想做个视频在寿宴上放，就是回忆他这辈子的那种，要感人一点。我手上有一堆照片，还有几段家里人录的视频。但我从来没剪过视频，不知道从哪下手，你教教我怎么弄。",
+ "result": "**小样（片头）：**\n黑屏淡入 → 老照片＋字幕「六十年，谢谢您」\n→ 按年代放照片，穿插家人祝福 → 全家福定格\n\n**我猜的：** 3-5 分钟，寿宴大屏播放，配一首爸爸熟悉的老歌。\n\n**第一题 用什么剪？**\nA 剪映（手机电脑都有，新手友好）（推荐）　B 手机自带剪辑（最简单）　C Premiere（专业，难）　D 网页剪辑（打开即用）　E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止大屏出现黑边（大屏多为 16:9）。\n\n**第二题 怎么排顺序？**\nA 时间线（按年代排）（推荐）　B 分章节（按身份分段）　C 倒叙（先现在后过去）　D 混剪（跟着情绪走）　E 其他：直接说\n💡 时间线 = 按年代排，写上能防止照片乱序。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "52d72aba-b56e-49f6-a5a9-529859341258",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 383,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 1454,
+  "output_tokens_details": {
+   "thinking_tokens": 1079
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 383,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1454,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 383,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 383
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0196553,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样**（开场字幕）\n🎂「今天是你的日子」\n「这一年，谢谢有你。」\n\n我猜的：做成 30 秒左右，配音乐和字幕，发微信。\n\n**第一题 用什么做？**\nA 剪映（手机剪辑软件）（推荐）　B 视频生成 AI（输入文字出视频）　C 电脑剪辑软件（如 Premiere）　E 其他：直接说\n💡 画幅 = 视频宽高比，写上能防止发出去被裁边或有黑边。\n\n**第二题 做成什么形式？**\nA 照片混剪（照片配音乐串成短片）（推荐）　B 祝福合集（多人各录一句拼起来）　C 文字动画（只有字和动效）　E 其他：直接说\n💡 混剪 = 多段素材剪成一条，写上能防止只出一张图。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "bfb038a6-3a96-40ab-9999-16bfab4e79a1",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1166,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1166,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1166,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1166
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.004808,
+ "error": null
+}

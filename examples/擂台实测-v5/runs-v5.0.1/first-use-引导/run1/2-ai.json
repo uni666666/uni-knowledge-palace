@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我想做个生日邀请图，给我女儿的，她要过七岁生日了。",
+ "result": "**小样**（文字版）：\n```\n🎂 小公主 [补充：名字] 的 7 岁生日派对\n时间：[补充]　地点：[补充]\n快来一起玩！回复请联系：[补充]\n```\n\n**我猜的**：竖版手机图，主题可爱明亮，要发微信群给小朋友家长。\n\n**第一题｜用什么工具做？**\nA 生图 AI（推荐，让 AI 画整张图）　B 模板软件（如美图、Canva，套现成版式）　C 让 AI 只画背景（自己再加字）　D 不确定　E 其他：直接说\n💡 画幅 = 图的长宽比例，要在工具设置里选（如 3:4、9:16），写上能防止发微信被裁掉。\n\n**第二题｜什么风格？**\nA 卡通可爱（推荐）　B 童话公主　C 气球彩旗派对风　D 简约清新　E 其他：直接说\n💡 风格词 = 画面整体的味道，写上能防止 AI 随机给你画成偏写实或偏成人的样子。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "663dd9ad-31a6-4e7b-b2af-3fdecccff4e7",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 444,
+  "cache_read_input_tokens": 2465,
+  "output_tokens": 389,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 444,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 389,
+    "cache_read_input_tokens": 2465,
+    "cache_creation_input_tokens": 444,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 444
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0139283,
+ "error": null
+}

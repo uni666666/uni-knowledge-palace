@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "这个怎么用？",
+ "result": "用法就三步：\n\n1. **说你想做什么**，大白话、口语、有错别字都行。比如：「我想给朋友做个生日祝福视频。」\n2. **我问你 1-2 道选择题**，你回「第一题 A」就行，也可以选 E 直接说自己的想法。说「够了」我就直接出结果。\n3. **我给你成品**，再附一张「行话卡」，教你这次最关键的一个词。\n\n照着说的例子：\n- 「我想写个请假的微信，别太生硬」→ 直接说这句就行。\n- 「帮我做个旅行清单，去三亚五天」→ 短东西我会直接做全。\n- 「我想生成一张图，可爱的猫在咖啡店」→ 我会问你用什么工具，再写提示词。\n\n想更细，就说「细一点」；想学一个领域的词，说「速通 XX」；贴了结果给我看，说「对账」。\n\n现在你想做什么？",
+ "session_id": "b903397b-696b-4dd6-ab50-2deda57f1788",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 248,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 321,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 248,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 321,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 248,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 248
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0074593,
+ "error": null
+}

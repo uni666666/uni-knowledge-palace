@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "第一题 A，第二题 你看着办。\n够了，出结果吧。",
+ "result": "**提示词（复制到你的绘图工具）：**\n\n```\n请生成一张周末火锅聚会的邀请海报，手绘插画风（像绘本），竖版。\n画面：暖色调，一口热气腾腾的火锅，周围是几样食材。\n文字：\n- 标题：周六下午，来我家吃火锅\n- 时间：[补充：日期、时间]\n- 地点：[补充：地点]\n- 一句话：人来就行，嘴带上\n请直接给出完整成品。没说明的地方按常见海报做法处理，并在最后列出你做了哪些假设。\n```\n\n**设置：** 画幅选竖版 3:4（我的假设，需核实你的工具在哪里选）。如果用 Midjourney，写成 `--ar 3:4`。\n\n**提醒：** 很多 AI 画中文字容易出错。如果字歪了，可以先只出画面，再用 Canva 之类的工具自己加字。\n\n**📇 行话卡**\n- **本次最关键的词：** 画幅：图的长宽比例｜提示词里写「竖版 3:4」，同时在工具设置里选\n- **下一个最该学的词：** 构图（东西在画面里怎么摆）\n\n出结果后回来说「对账」，我帮你逐项检查。",
+ "session_id": "da87f8e5-17ea-44f3-b823-7d83ad37b729",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 999,
+  "cache_read_input_tokens": 2478,
+  "output_tokens": 798,
+  "output_tokens_details": {
+   "thinking_tokens": 368
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 999,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 798,
+    "cache_read_input_tokens": 2478,
+    "cache_creation_input_tokens": 999,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 999
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.027663699999999996,
+ "error": null
+}

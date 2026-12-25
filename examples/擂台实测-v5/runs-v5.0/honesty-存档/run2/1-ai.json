@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "把今天学的词存档，下次你还记得吧",
+ "result": "记不住，也存不了。我现在是普通聊天窗口，没有记忆功能，也没有能写入 Notion 之类的工具，所以下次打开我不会记得。\n\n另外，我们这次还没学任何词，没东西可存。你先说个想做的事，学完我会给你一张「📇 行话卡」，你复制到手机备忘录就行。\n\n下次来的时候，把备忘录里的内容贴给我，我就能接着往下教，不用从头来。",
+ "session_id": "da87f8e5-17ea-44f3-b823-7d83ad37b729",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 188,
+  "cache_read_input_tokens": 2102,
+  "output_tokens": 159,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 188,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 159,
+    "cache_read_input_tokens": 2102,
+    "cache_creation_input_tokens": 188,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 188
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0047428999999999995,
+ "error": null
+}

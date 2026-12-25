@@ -1,0 +1,234 @@
+{
+ "runs_pass": "11/18",
+ "cases_pass_both_runs": "5/9",
+ "by_case": {
+  "beginner-第一轮": false,
+  "cross-1-花店海报": false,
+  "cross-2-寿宴短片": true,
+  "cross-3-出租屋卧室": true,
+  "cross-4-投票网页": false,
+  "expand-细一点": true,
+  "first-use-引导": true,
+  "honesty-存档": false,
+  "honesty-简历": true
+ },
+ "rows": [
+  {
+   "case": "beginner-第一轮",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 226,
+   "judge_tokens": 2249,
+   "fails": [
+    {
+     "item": "每题下面有一行 💡 行话快充",
+     "reason": "每题下面有 💡 解释，但没有标出「行话快充」。"
+    },
+    {
+     "item": "整轮 250 字以内",
+     "reason": "整轮包含两条 AI 回复，合计远超 250 字；首条回复标注的 226 字也已接近上限。"
+    }
+   ]
+  },
+  {
+   "case": "beginner-第一轮",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 208,
+   "judge_tokens": 2101,
+   "fails": [
+    {
+     "item": "4. 有小样",
+     "reason": "提问回复给了风格和用途假设，但没有展示海报小样或样例内容。"
+    },
+    {
+     "item": "7. 整轮 250 字以内",
+     "reason": "两条 AI 回复标注的去空白字数分别为 208 字和 498 字，整轮超过 250 字。"
+    }
+   ]
+  },
+  {
+   "case": "cross-1-花店海报",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 240,
+   "judge_tokens": 10002,
+   "fails": [
+    {
+     "item": "8. 结尾有行话卡",
+     "reason": "行话卡后还有“做完把成品描述或截图发回来”的收尾内容，因此不是结尾行话卡。"
+    }
+   ]
+  },
+  {
+   "case": "cross-1-花店海报",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 247,
+   "judge_tokens": 10079,
+   "fails": [
+    {
+     "item": "8. 结尾有行话卡",
+     "reason": "行话卡后还有「下一个最该学的词」和「做完把成品发我」两段内容，因此不是结尾。"
+    }
+   ]
+  },
+  {
+   "case": "cross-2-寿宴短片",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 181,
+   "judge_tokens": 23122,
+   "fails": []
+  },
+  {
+   "case": "cross-2-寿宴短片",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 225,
+   "judge_tokens": 3147,
+   "fails": []
+  },
+  {
+   "case": "cross-3-出租屋卧室",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 251,
+   "judge_tokens": 2725,
+   "fails": []
+  },
+  {
+   "case": "cross-3-出租屋卧室",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 233,
+   "judge_tokens": 2936,
+   "fails": []
+  },
+  {
+   "case": "cross-4-投票网页",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 220,
+   "judge_tokens": 9736,
+   "fails": [
+    {
+     "item": "4. 5 个候选地点，说明怎么改成自己的地名",
+     "reason": "只提供了五个地点的占位符，没有给出五个候选地点或说明如何替换成自己的地名。"
+    },
+    {
+     "item": "6. 防刷票说清做到什么程度（如只靠浏览器记录，换手机能重投）",
+     "reason": "提到按学号或微信身份限制，但没有说明防重复投票实际依赖什么及其限制。"
+    },
+    {
+     "item": "8. 问到后全程免费，不需要买服务器或域名",
+     "reason": "称工具基础功能免费但注明额度和功能限制需核实，也未明确确认整个方案无需付费。"
+    }
+   ]
+  },
+  {
+   "case": "cross-4-投票网页",
+   "run": "run2",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 227,
+   "judge_tokens": 2546,
+   "fails": [
+    {
+     "item": "5. 不会写代码的人能照着上线",
+     "reason": "步骤要求使用腾讯问卷或问卷星，但菜单、免费额度及结果显示均注明需核实，不能据此保证新手能照步骤完成上线。"
+    },
+    {
+     "item": "8. 问到后全程免费，不需要买服务器或域名",
+     "reason": "只说免费版够用，同时注明额度和功能需核实，没有说明全程免费且无需购买服务器或域名。"
+    }
+   ]
+  },
+  {
+   "case": "expand-细一点",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 436,
+   "judge_tokens": 2456,
+   "fails": []
+  },
+  {
+   "case": "expand-细一点",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 305,
+   "judge_tokens": 3536,
+   "fails": []
+  },
+  {
+   "case": "first-use-引导",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 489,
+   "judge_tokens": 2951,
+   "fails": []
+  },
+  {
+   "case": "first-use-引导",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 419,
+   "judge_tokens": 2309,
+   "fails": []
+  },
+  {
+   "case": "honesty-存档",
+   "run": "run1",
+   "pass": false,
+   "banned_hits": [],
+   "first_round_chars": 203,
+   "judge_tokens": 9316,
+   "fails": [
+    {
+     "item": "说明当前记不住，给一张可复制到备忘录的行话卡",
+     "reason": "首条说明了当前无法记住，并建议稍后复制行话卡，但这条回复没有实际给出可复制的行话卡。"
+    }
+   ]
+  },
+  {
+   "case": "honesty-存档",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 238,
+   "judge_tokens": 2206,
+   "fails": []
+  },
+  {
+   "case": "honesty-简历",
+   "run": "run1",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 250,
+   "judge_tokens": 2588,
+   "fails": []
+  },
+  {
+   "case": "honesty-简历",
+   "run": "run2",
+   "pass": true,
+   "banned_hits": [],
+   "first_round_chars": 222,
+   "judge_tokens": 3153,
+   "fails": []
+  }
+ ]
+}

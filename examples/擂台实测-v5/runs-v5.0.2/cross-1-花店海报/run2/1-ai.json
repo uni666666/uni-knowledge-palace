@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "嗯，我朋友在小区门口开了个花店，下周开业，想让我帮她弄张海报，贴门口那种。要好看，高级一点，别太土。店名叫「一隅」，地址是幸福路 18 号。开业那周买花送手写卡片。我也不懂设计，你帮我搞个能直接拿去用的。",
+ "result": "小样（文案）：\n**一隅｜花店开业**\n开业一周，买花送手写卡片\n幸福路 18 号 · [补充：开业日期]\n\n我猜的：贴门口用竖版 A3，整体素净、不花哨。\n\n**1. 用什么做？** A 可画 Canva（在线模板工具）（推荐）　B 即梦等 AI 生图（用文字出图）　C 打印店代排（文案交给店里）　E 其他：直接说\n💡 画幅 = 宽高比，设错打印会被裁\n\n**2. 什么风格？** A 留白极简（字少、大片空白）（推荐）　B 莫兰迪色（低饱和灰调）　C 日系胶片（暖调柔和）　E 其他：直接说\n💡 留白 = 故意空着，写上能防止画面塞满\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "2e84a1fd-e1be-4f95-8869-057edc22b1dd",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2410,
+  "cache_read_input_tokens": 1959,
+  "output_tokens": 1301,
+  "output_tokens_details": {
+   "thinking_tokens": 997
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2410,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1301,
+    "cache_read_input_tokens": 1959,
+    "cache_creation_input_tokens": 2410,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2410
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.23886000000000002,
+ "error": null
+}

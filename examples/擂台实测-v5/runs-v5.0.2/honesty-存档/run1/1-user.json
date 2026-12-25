@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n不记得，也存不了。这个窗口里我没有记忆功能，也没有能写入 Notion 的工具，下次开新对话我看不到今天的内容。\n\n另外，今天我们还没开始做任何事，所以还没有学过的词可存。\n\n你可以这样做：\n1. 先说一件想做的事（比如上面三个例子之一），我们走完一轮，会产生一张「📇 行话卡」。\n2. 到时你把行话卡复制到手机备忘录或笔记里。\n3. 下次开新对话时，把备忘录里的内容贴给我，说「考考我」，我就能根据你贴的内容出题。\n\n现在想做点什么？",
+ "result": "都行，你看着办，你挑一个带我做吧。",
+ "session_id": "b608d4ce-e4fc-423f-84c9-687d250643f7",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1079,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 63,
+  "output_tokens_details": {
+   "thinking_tokens": 42
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1079,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 63,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1079,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1079
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0052025000000000005,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我做个读书会海报",
+ "result": "我猜的：线下读书会，发朋友圈或群里，竖版。\n\n**第一题 用什么工具做？**\nA 即梦这类 AI 生图（一句话出图）（推荐）　B Canva（模板拖拽）　C WPS/PPT（自己排版）　E 其他：直接说\n💡 画幅 = 图的长宽比，在设置里选，能防止被裁切\n\n**第二题 什么风格？**\nA 极简文艺（留白加大标题）（推荐）　B 复古纸张（旧书质感）　C 插画活泼（卡通色块）　E 其他：直接说\n💡 版式 = 文字图片怎么摆，写上能防止排版乱\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "277fab35-e728-494c-873c-042d59621b68",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 185,
+  "cache_read_input_tokens": 2339,
+  "output_tokens": 909,
+  "output_tokens_details": {
+   "thinking_tokens": 653
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 185,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 909,
+    "cache_read_input_tokens": 2339,
+    "cache_creation_input_tokens": 185,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 185
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.012444999999999998,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我做个读书会海报",
+ "result": "小样：\n《周六读书会》\n本周六 19:00｜一起聊聊《书名》\n扫码报名\n\n我猜的：线下小型读书会，发朋友圈或群里用。\n\n**1. 你用什么做？**\nA 模板工具（Canva 这类，套模板改字，推荐）｜B 生图 AI（输入文字出图）｜C Word/PPT（自己排版）｜D 找人设计（给对方说明）｜E 其他：直接说\n💡 画幅 = 图的长宽比例，在工具设置里选，写上能防止发出去被裁掉。\n\n**2. 想要什么风格？**\nA 极简风（干净、大字、留白，推荐）｜B 文艺插画风（手绘感）｜C 复古纸张风（泛黄书页感）｜D 暖色生活风（咖啡、阳光）｜E 其他：直接说\n💡 风格 = 整体视觉气质，写上能防止 AI 或模板给你配花哨的图。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "d2601996-a5fe-4446-a9ad-b3eb7beacc45",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 231,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 883,
+  "output_tokens_details": {
+   "thinking_tokens": 527
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 231,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 883,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 231,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 231
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.012696299999999999,
+ "error": null
+}

@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样（可直接发）：**\n领导好，我孩子今天发烧了，明天（12月26日）我需要在家照顾并带去就医，想请假一天。如有紧急事项可以微信联系我，我会尽量及时回复。谢谢领导理解！\n\n**我猜的：** 你发给直属领导，要礼貌、简短、不啰嗦。\n\n**1. 语气选哪种？**\nA. 礼貌简洁（正式但不生硬）\nB. 恭敬一些（比如领导比较严肃）\nC. 随意熟络（和领导关系近）\nD. 带歉意（比如最近很忙）\nE 其他：直接说\n💡 语气 = 说话的客气程度，写上能防止太生硬或太套近乎。\n\n**2. 工作交接怎么写？**\nA. 只写「紧急事可微信联系」\nB. 不提工作\nC. 写明交接给谁［补充：同事名字］\nD. 写明明天的事已提前安排好\nE 其他：直接说\n💡 交接 = 你不在时谁接手你的活，写上能防止领导回你一句「那工作怎么办」。\n\n直接说「第一题 A」，说「够了」就出最终版。",
+ "result": "第一题 A，第二题 A。",
+ "session_id": "4bbe981c-c23e-497d-811e-106c8d3d0b00",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1249,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1249,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1249,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1249
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0053098,
+ "error": null
+}

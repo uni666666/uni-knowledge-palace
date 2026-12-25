@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n我参考了：没找到你的旧资料，先按常见情况做。\n\n**要做｜** 租房卧室软装改造方案｜自己住，预算≈2000元\n**必须｜** 预算≈2000｜**最好｜** 温馨、舒服｜**待确认｜** 不能动墙地？风格？\n\n**小样（预算分配）**\n- 灯光：暖光灯泡＋床头灯 ≈200\n- 床品：四件套＋毯子 ≈500\n- 窗帘：遮光暖色 ≈300\n- 墙面：挂画、灯串 ≈300\n- 地毯＋收纳 ≈500，机动 ≈200\n\n**我猜的：** 你是租房，不能钉墙、不能刷漆，所以只做搬走能还原的改造。\n\n**1. 风格？**\nA 奶油风（米白＋浅木）｜B 原木风｜C 复古｜D 极简｜E 其他：直接说\n💡 色调 = 配色，写上能防止买回来颜色打架。\n\n**2. 最想先解决哪里丑？**\nA 灯光冷或暗｜B 墙面旧｜C 杂乱｜D 床品旧｜E 其他：直接说\n💡 视觉焦点 = 进门第一眼看的地方，写上能防止钱撒得太散。\n\n**3. 房东限制？**\nA 不能钉也不能贴｜B 可用无痕胶｜C 随便改｜E 其他：直接说\n💡 可逆改造 = 搬走能还原，写上能防止推荐你不能做的事。\n\n可以说「第一题 A，第二题其他……」或回「1A 2A 3A」，「够了」定稿，「省着点」只问 1 题。",
+ "result": "1选B原木风，2选A，主要是我这屋朝北，白天也挺暗的。3的话，房东不让打孔，也不让刷墙。",
+ "session_id": "bc7d7371-a720-4799-a85d-a458e1d07627",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1598,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 228,
+  "output_tokens_details": {
+   "thinking_tokens": 175
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1598,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 228,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1598,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1598
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0089724,
+ "error": null
+}

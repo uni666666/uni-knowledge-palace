@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n我猜的：租房不能大动，钱主要花在灯光、床品、墙面装饰上。\n\n小样：暖黄灯带＋米色床品＋免钉挂画，约 2000 内。\n\n**1. 风格**：A 奶油风（米白＋原木，最温馨）（推荐） B 日式原木风（简洁少物） C 北欧风（白灰＋绿植） E 其他：直接说\n💡 风格 = 整体配色感觉，写上能防止买来不搭\n\n**2. 改动程度**：A 软装（不动墙，只换布艺灯饰）（推荐） B 轻改（可用免钉胶、墙贴） C 可刷墙（房东同意） E 其他：直接说\n💡 软装 = 可搬走的布艺灯饰，写上能防止花冤枉钱\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题我喜欢原木色，不要粉色少女风，奶油风加原木可以。第二题选 A，房东不让打孔也不让刷墙。",
+ "session_id": "d5d0dcbb-dc09-4fb8-99b4-c7755e9ec1d1",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1314,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 55,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1314,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 55,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1314,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1314
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0059689,
+ "error": null
+}

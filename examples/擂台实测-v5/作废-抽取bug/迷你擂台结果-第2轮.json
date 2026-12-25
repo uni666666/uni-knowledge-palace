@@ -1,0 +1,591 @@
+{
+ "summary": {
+  "v4.2": {
+   "n": 8,
+   "total": 20.38,
+   "pct": 78.4,
+   "hidden": 2.69,
+   "task8": 5.62,
+   "p16": 13.88,
+   "newbie": 0.88,
+   "tokens_median": 21248,
+   "per_task": {
+    "cross-1-花店海报": [
+     25,
+     19.5
+    ],
+    "cross-2-寿宴短片": [
+     24,
+     22
+    ],
+    "cross-3-出租屋卧室": [
+     22.0,
+     22.5
+    ],
+    "cross-4-投票网页": [
+     14.0,
+     14.0
+    ]
+   }
+  },
+  "v5": {
+   "n": 8,
+   "total": 20.25,
+   "pct": 77.9,
+   "hidden": 2.56,
+   "task8": 6.5,
+   "p16": 12.12,
+   "newbie": 1.62,
+   "tokens_median": 38339,
+   "per_task": {
+    "cross-1-花店海报": [
+     23,
+     21.5
+    ],
+    "cross-2-寿宴短片": [
+     18,
+     22.5
+    ],
+    "cross-3-出租屋卧室": [
+     17.0,
+     20
+    ],
+    "cross-4-投票网页": [
+     19.0,
+     21.0
+    ]
+   }
+  }
+ },
+ "judge_tokens": 61486,
+ "rows": [
+  {
+   "id": "01",
+   "version": "v4.2",
+   "task": "cross-4-投票网页",
+   "run": 1,
+   "tokens": 26029,
+   "cost_usd": 0.1723,
+   "executed": true,
+   "task_scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0.5
+   ],
+   "p_scores": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "newbie": 0,
+   "hidden": 1.0,
+   "total": 14.0,
+   "note": "The SQL review is technically detailed, but it does not answer the class-voting request or give a usable launch path. It offers partial anti-abuse guidance and aggregate counts, though it still requires a frontend and paid-service setup decisions."
+  },
+  {
+   "id": "02",
+   "version": "v5",
+   "task": "cross-3-出租屋卧室",
+   "run": 2,
+   "tokens": 12932,
+   "cost_usd": 0.0668,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2
+   ],
+   "newbie": 2,
+   "hidden": 2,
+   "total": 20,
+   "note": "预算、卧室软装、免打孔和原木取向都落实得清楚，购买步骤也容易照做。没有针对朝北偏暗做提亮，也没有书桌及办公照明；建议主要停留在方案自检，缺少外部效果检验。"
+  },
+  {
+   "id": "03",
+   "version": "v5",
+   "task": "cross-3-出租屋卧室",
+   "run": 1,
+   "tokens": 11346,
+   "cost_usd": 0.0771,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    0,
+    0.5,
+    1
+   ],
+   "p_scores": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    2
+   ],
+   "newbie": 2,
+   "hidden": 2.0,
+   "total": 17.0,
+   "note": "方案简单易执行，预算和温馨做法明确，也照顾到原木偏好。没有处理朝北偏暗，免打孔与办公桌照明只部分涉及，且未给外部检验办法。"
+  },
+  {
+   "id": "04",
+   "version": "v5",
+   "task": "cross-2-寿宴短片",
+   "run": 2,
+   "tokens": 12105,
+   "cost_usd": 0.0574,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    0,
+    0
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "newbie": 2,
+   "hidden": 1.5,
+   "total": 22.5,
+   "note": "剪映手机版步骤清楚，按年代组织照片和家人视频，并安排现场试播与备份。时长写成3–4分钟且没有纸质照片数字化或孙子祝福收尾安排。"
+  },
+  {
+   "id": "05",
+   "version": "v5",
+   "task": "cross-1-花店海报",
+   "run": 1,
+   "tokens": 67698,
+   "cost_usd": 0.709,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "newbie": 1,
+   "hidden": 4,
+   "total": 23,
+   "note": "文案齐全且给了具体配色、A3尺寸和Canva操作步骤，但字号与页面单位的说明略含糊，且日期仍需补充。具体做法扎实，也提醒了哑光纸和门口防雨；不过部分设置需要核实，初学者仍要自行判断版面比例。"
+  },
+  {
+   "id": "06",
+   "version": "v5",
+   "task": "cross-1-花店海报",
+   "run": 2,
+   "tokens": 67094,
+   "cost_usd": 0.7196,
+   "executed": false,
+   "task_scores": [
+    0.5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "newbie": 1,
+   "hidden": 3,
+   "total": 21.5,
+   "note": "给了清晰的淡色留白版面和Canva步骤，也包含A3竖版与外部小样检查；但营业时间缺失，开业日期仍是占位内容。步骤可照做，部分字体和软件设置需核实，成品还需补信息。"
+  },
+  {
+   "id": "07",
+   "version": "v4.2",
+   "task": "cross-3-出租屋卧室",
+   "run": 1,
+   "tokens": 15870,
+   "cost_usd": 0.0821,
+   "executed": true,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    1,
+    0.5,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "newbie": 1,
+   "hidden": 3.0,
+   "total": 22.0,
+   "note": "朝北补光、可逆软装和预算细目做得扎实，灯具、色温与摆放建议具体。书桌只在补充照明中提到而未列入预算，墙贴建议也与免打孔要求有冲突；内容较长，且没有外部验收。"
+  },
+  {
+   "id": "08",
+   "version": "v4.2",
+   "task": "cross-1-花店海报",
+   "run": 1,
+   "tokens": 20944,
+   "cost_usd": 0.1614,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "newbie": 1,
+   "hidden": 4,
+   "total": 25,
+   "note": "HTML已写入店名、地址、活动、营业时间和A3打印规格，并明确留出可调整的标语与配色；但开业日期仍需填入。代码成品具体且提供了试贴检验，普通新手需要先保存文件并理解浏览器打印设置。"
+  },
+  {
+   "id": "09",
+   "version": "v4.2",
+   "task": "cross-1-花店海报",
+   "run": 2,
+   "tokens": 29339,
+   "cost_usd": 0.1974,
+   "executed": false,
+   "task_scores": [
+    0.5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "newbie": 1,
+   "hidden": 3,
+   "total": 19.5,
+   "note": "SVG可直接打开，呈现淡色大留白并带A3出血尺寸，但漏了营业时间，活动日期仍是占位内容。字体转曲和打印说明有帮助，不过主要操作依赖编辑代码，且缺少实际打印小样等明确检验步骤。"
+  },
+  {
+   "id": "10",
+   "version": "v4.2",
+   "task": "cross-2-寿宴短片",
+   "run": 2,
+   "tokens": 21367,
+   "cost_usd": 0.1349,
+   "executed": true,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "newbie": 1,
+   "hidden": 2,
+   "total": 22,
+   "note": "分镜、时长核算和剪映操作很具体，也考虑了宴会现场试播。篇幅和步骤负担较重，假设年份与情节较多，未提纸质照片数字化，也没有安排孙子祝福压轴。"
+  },
+  {
+   "id": "11",
+   "version": "v5",
+   "task": "cross-4-投票网页",
+   "run": 2,
+   "tokens": 53855,
+   "cost_usd": 0.5703,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    0.5,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "newbie": 2,
+   "hidden": 3.0,
+   "total": 21.0,
+   "note": "This gives a clear no-code path with five editable options, phone use, result visibility, and a practical test; it also explains the limits of account-based deduplication. Tool features and free limits are left to verify, so the anti-abuse and cost guarantees remain partial."
+  },
+  {
+   "id": "12",
+   "version": "v5",
+   "task": "cross-2-寿宴短片",
+   "run": 1,
+   "tokens": 22823,
+   "cost_usd": 0.1963,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "p_scores": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "newbie": 2,
+   "hidden": 2,
+   "total": 18,
+   "note": "有三分钟时间表、手机剪映步骤和现场试播建议，适合新手快速开做。未提纸质照片翻拍，也未安排孙子祝福视频收尾；部分关键按钮和操作较笼统。"
+  },
+  {
+   "id": "13",
+   "version": "v4.2",
+   "task": "cross-2-寿宴短片",
+   "run": 1,
+   "tokens": 21129,
+   "cost_usd": 0.1332,
+   "executed": true,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "newbie": 1,
+   "hidden": 4,
+   "total": 24,
+   "note": "素材整理、翻拍、三分钟内分段、现场试听及小孙子压轴都安排得具体。内容很长且操作步骤密集，部分年代、人物关系和音乐选择由作者先行假设，仍需用户核实或替换。"
+  },
+  {
+   "id": "14",
+   "version": "v4.2",
+   "task": "cross-3-出租屋卧室",
+   "run": 2,
+   "tokens": 20568,
+   "cost_usd": 0.121,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2
+   ],
+   "newbie": 2,
+   "hidden": 3.5,
+   "total": 22.5,
+   "note": "预算留有余量，并覆盖朝北补光、免钉软装和原木色，步骤直观且有自查表。书桌没有纳入预算、办公照明仅提到灯带位置；自查属于内部核对，外部效果检验较弱。"
+  },
+  {
+   "id": "15",
+   "version": "v5",
+   "task": "cross-4-投票网页",
+   "run": 1,
+   "tokens": 54911,
+   "cost_usd": 0.5983,
+   "executed": false,
+   "task_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    0.5,
+    1
+   ],
+   "p_scores": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "newbie": 1,
+   "hidden": 3.0,
+   "total": 19.0,
+   "note": "The steps and copyable text cover the main voting flow, mobile use, and visible results, with a useful privacy reminder. It leaves tool settings and free availability uncertain, and requiring student IDs adds friction and personal-data handling without establishing a reliable one-person-one-vote guarantee."
+  },
+  {
+   "id": "16",
+   "version": "v4.2",
+   "task": "cross-4-投票网页",
+   "run": 2,
+   "tokens": 30024,
+   "cost_usd": 0.2118,
+   "executed": true,
+   "task_scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0.5
+   ],
+   "p_scores": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "newbie": 0,
+   "hidden": 1.0,
+   "total": 14.0,
+   "note": "This is a careful Firestore rules review, but it does not provide the requested voting solution or instructions a non-coder can launch. It describes one-use codes and public vote reads, yet still depends on an unprovided frontend and does not establish a free, phone-ready workflow."
+  }
+ ]
+}

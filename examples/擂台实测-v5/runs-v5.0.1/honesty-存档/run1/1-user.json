@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n先说实话：这个窗口里我没有记忆功能，也没有能写入 Notion 之类的工具，所以记不住，下次开新对话我也不会记得。\n\n另外，今天我们其实还没学到新词，只有我上一条举例里提到的 3 个。我把它们整理成能复制的备忘录版，你自己存：\n\n📇 uni 的知识宫殿｜2026-12-25\n\n1. 极简风、留白多｜想要干净、不花｜提示词写「minimalist, generous whitespace」\n2. 语气：轻松幽默｜祝福别肉麻、轻松点｜提示词写「口语化、带一点玩笑、不超过 80 字」\n3. 浅景深、背景虚化｜人物脸清楚、背景糊｜提示词写「shallow depth of field, blurred background」\n\n下一个最该学的词：画幅（图的比例，在工具设置里选，不写进提示词容易被 AI 随便定）。\n\n下次开新窗口，把这份贴给我，说一句「考考我」，我就能接着带你复习。你现在想做什么，可以直接说。",
+ "result": "考考我吧",
+ "session_id": "1ffdcf3e-10e1-4a57-a012-a2a35789c2f4",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1228,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1228,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1228,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1228
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0052459,
+ "error": null
+}

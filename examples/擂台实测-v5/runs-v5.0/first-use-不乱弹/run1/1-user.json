@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n**小样：**\n🎂 三岁啦！\n从巴掌大的小团子，到每天拆家、蹭腿、等我回家的家人。\n谢谢你来当我的狗，新的一岁继续多吃多睡，健健康康～\n\n**我猜的：** 温暖带点幽默，配几张照片。\n\n**第一题 语气**\nA 温情带点皮（暖心加一点调侃）\nB 吐槽体（纯搞笑）\nC 走心长文（讲故事）\nD 极简晒图（一句话）\nE 其他：直接说\n💡 语气 = 说话的腔调，写上能防止写得太官方或太肉麻。\n\n**第二题 视角**\nA 我对外说（主人口吻）\nB 狗狗自己说（拟人）\nC 对狗狗说（写给它）\nE 其他：直接说\n💡 视角 = 谁在说话，写上能防止人称乱换。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A",
+ "session_id": "3383cc47-1826-4d96-913a-037c827e1f72",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1174,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 13,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1174,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 13,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1174,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1174
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0050815999999999995,
+ "error": null
+}

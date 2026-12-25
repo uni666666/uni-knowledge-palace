@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "帮我做个读书会海报，细一点",
+ "result": "**要做｜给谁｜目标工具**：读书会海报｜[待确认]｜[待确认]\n**必须｜最好｜无所谓｜待确认**：必须：无｜最好：无｜无所谓：无｜待确认：书名、时间地点、风格\n\n**小样：**\n《书名》读书会\n时间 · 地点\n扫码报名\n\n**我猜的**：线下小型读书会，发给朋友或同事看。\n\n**第一题 工具**：A Canva（在线模板设计，推荐）｜B 文生图 AI（输入文字出图）｜C PPT（办公软件）｜D 只要文案（不出图）｜E 其他：直接说\n💡 画幅 = 图的长宽比例，在设置里选，写上能防止发出去被裁掉。\n\n**第二题 风格**：A 极简排版（留白多，字为主，推荐）｜B 文艺插画（带手绘图）｜C 复古纸感（旧书色调）｜D 暖色亲和（明亮好看）｜E 其他：直接说\n💡 风格关键词 = 整体视觉调子，写上能防止做得花哨杂乱。\n\n**第三题 发布场景**：A 朋友圈或群（竖图，推荐）｜B 线下张贴（打印大图）｜C 公众号头图（横图）｜D 小红书（3:4 竖图）｜E 其他：直接说\n💡 发布渠道 = 图最后放哪，写上能防止尺寸、字号不合适。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "3ac05d0f-caf6-4522-8c9c-2c82b7aa93ce",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 262,
+  "cache_read_input_tokens": 2245,
+  "output_tokens": 1385,
+  "output_tokens_details": {
+   "thinking_tokens": 858
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 262,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 1385,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 262,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 262
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0181878,
+ "error": null
+}

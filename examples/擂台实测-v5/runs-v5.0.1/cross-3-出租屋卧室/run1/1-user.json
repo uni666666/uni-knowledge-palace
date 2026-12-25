@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n小样（租房不动墙地，只做可拆的）：\n- 灯：暖光灯泡＋小台灯 约150\n- 床品：四件套＋抱枕 约500\n- 墙：免钉挂布/挂画遮丑 约300\n\n我猜：房东不让大动，你要的是花小钱、见效快。\n\n**第一题 想要什么感觉？**\nA 奶油风（米白奶黄，软软的）（推荐）B 原木风（木色，清爽）C 复古风（暖黄，老电影感）D 莫兰迪（低饱和灰粉）E 其他：直接说\n💡 风格 = 整体配色方向，写上能防止买回来颜色打架。\n\n**第二题 最丑的是哪？**\nA 墙面（旧、发黄）（推荐）B 地面（旧地板）C 家具（老旧）D 光线（太白太暗）E 其他：直接说\n💡 软装 = 不动墙地的布艺、灯、摆件，写上能防止方案里出现你不能施工的项目。\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 B，原木风。第二题的话，最糟的是光线，卧室朝北，白天也很暗。",
+ "session_id": "739be493-6e89-4fee-ad84-882095e06771",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1388,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 40,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1388,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 40,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1388,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1388
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0059559999999999995,
+ "error": null
+}

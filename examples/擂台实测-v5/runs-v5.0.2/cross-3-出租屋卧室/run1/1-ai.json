@@ -1,0 +1,42 @@
+{
+ "system": "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。",
+ "user": "我租的房子卧室太丑了，想改造一下，预算两千块左右，就想住着舒服点、温馨点。你给我出个方案吧，我对这些完全不懂。",
+ "result": "**我猜的：** 租房不能动墙和地，主要靠灯光、布艺、小摆设。\n\n**小样：** 暖黄灯 + 米色床品 + 一块地毯，整体偏暖、偏软。\n\n**1. 风格** \nA 奶油风（米白加浅木，软软的）（推荐）　B 原木风（木色加绿植，清爽）　C 复古暖调（焦糖深色，有氛围）　E 其他：直接说 \n💡 色调 = 主色搭配，写上能防止买回来颜色打架\n\n**2. 钱先花哪** \nA 灯光（换暖光，变化最明显）（推荐）　B 床品（被套枕头，睡得舒服）　C 软装（地毯窗帘，铺满房间）　E 其他：直接说 \n💡 软装 = 能搬走的布艺摆设，写上能防止乱动房东的东西\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "session_id": "84932a57-d96b-4ac9-bc27-28fb6312fc49",
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 220,
+  "cache_read_input_tokens": 2339,
+  "output_tokens": 869,
+  "output_tokens_details": {
+   "thinking_tokens": 541
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 220,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 4,
+    "output_tokens": 869,
+    "cache_read_input_tokens": 2339,
+    "cache_creation_input_tokens": 220,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 220
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.021159,
+ "error": null
+}

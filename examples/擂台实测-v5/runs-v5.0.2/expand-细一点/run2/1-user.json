@@ -1,0 +1,42 @@
+{
+ "system": "你在扮演一个外行普通用户，正在用语音回答 AI 助手。严格遵守：\n1. AI 明确问到的问题，按人设回答；人设里没有的，答「都行」或「你看着办」，不要编。\n2. AI 没问到的事，不要主动提——外行根本想不到要说这些。\n3. 唯一例外：AI 给出的方案里明确写了一个和你心里想要的直接冲突的东西，可以指出这一处。\n4. 口语化、简短。只输出你的回答。\n5. 如果 AI 这条回复已经给了最终成品或最终",
+ "user": "AI 助手对你说：\n\n要做：读书会海报｜给谁：待确认（我猜是想来报名的人）｜目标工具：待确认\n必须：待确认｜最好：待确认｜无所谓：待确认\n\n小样：\n《周六夜读｜一起读〈活着〉》\n时间地点｜扫码报名\n\n我猜的：发朋友圈的竖版图，风格简约温暖。\n\n**1. 用什么做？** A Canva 可画（推荐）　B AI 生图（如 Midjourney）　C 手机修图 App　E 其他：直接说\n💡 画幅 = 图的宽高比，写上能防止被裁切\n\n**2. 发在哪？** A 朋友圈/微信群（推荐）　B 小红书　C 线下打印　E 其他：直接说\n💡 版式 = 内容怎么摆，写上能防止字乱挤\n\n**3. 风格？** A 极简文字为主（推荐）　B 插画风　C 复古纸张风　E 其他：直接说\n💡 配色 = 主色搭配，写上能防止花哨\n\n直接说「第一题 A」，说「够了」就出结果。",
+ "result": "第一题 A，第二题 A，第三题 A。",
+ "session_id": "28c9d33c-75ab-4298-beca-59d5ba118871",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1222,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 20,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1222,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 20,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1222,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1222
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost": 0.0053368,
+ "error": null
+}
