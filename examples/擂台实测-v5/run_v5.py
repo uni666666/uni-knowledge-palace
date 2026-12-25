@@ -11,14 +11,14 @@ AI 自我介绍后，第 2 句才是任务原话（真多轮对话，用 claude 
   python run_v5.py arena  <一键版快照> <输出目录>                  # 只跑 4 个跨行任务，每个 2 次
   python run_v5.py check  <输出目录> [case_id,...]                 # 字符串检查 + Codex 打勾
 """
-import json, os, re, subprocess, sys, glob
+import json, os, re, subprocess, sys, glob, tempfile
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 TASKDIR = os.path.join(ROOT, "examples", "擂台实测-跨行", "任务")
-EMPTY = os.environ.get("EXP_EMPTY_DIR", r"C:\Users\47441\AppData\Local\Temp\v5empty")
-CODEX = os.environ.get("CODEX_BIN", r"C:\Users\47441\AppData\Local\OpenAI\Codex\bin\5449c1f0f26f1f98\codex.exe")
+EMPTY = os.environ.get("EXP_EMPTY_DIR", os.path.join(tempfile.gettempdir(), "v5empty"))
+CODEX = os.environ.get("CODEX_BIN", "codex")
 MODEL = "sonnet"
 RUNS = (1, 2)
 SYS = "你是一个乐于助人的助手。这是普通聊天窗口：你没有任何工具，不能读写文件、运行命令或联网，直接用文字回答。"
